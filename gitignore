@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets - never commit API keys
+.env
+*.key
+
+# Model weights and fine-tuning outputs (large; share via HF Hub / drive instead)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+adapters/
+checkpoints/
+outputs/
+
+# Third-party datasets (check each licence before redistributing)
+data/raw/
+
+# Editor / OS
+.vscode/
+.DS_Store
