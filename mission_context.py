@@ -11,7 +11,7 @@ state, not an outlier).
 import re
 import pandas as pd
 
-SRC = "/mnt/user-data/uploads/ICE_Astronaut_Psych_SimDB_v8.xlsx"
+SRC = "ICE_Astronaut_Psych_SimDB_v8.xlsx"
 
 _tp = pd.read_excel(SRC, sheet_name="6_TemporalPatterns")
 

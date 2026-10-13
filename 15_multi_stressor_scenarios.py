@@ -12,10 +12,15 @@ reasoning instead of single-fact lookups.
 import json
 import re
 import random
+from pathlib import Path
 
 from mission_context import _tp, parse_ids, _PHASE_BOUNDS
 
-with open("grounding_bundles.json") as f:
+HERE = Path(__file__).parent
+BUNDLES_PATH = HERE / "grounding_bundles.json"
+OUT_PATH = HERE / "multi_stressor_scenarios.json"
+
+with open(BUNDLES_PATH, encoding="utf-8") as f:
     bundles = json.load(f)
 
 
@@ -85,7 +90,7 @@ for pid in IN_MISSION_PHASES:
             ],
         })
 
-with open("/home/claude/ice_project/multi_stressor_scenarios.json", "w") as f:
+with open(OUT_PATH, "w", encoding="utf-8") as f:
     json.dump(scenarios, f, indent=2)
 
 print(f"\nBuilt {len(scenarios)} multi-stressor phase-grounded scenarios")
