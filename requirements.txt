@@ -1,0 +1,13 @@
+# Needed now (data pipeline + tests)
+pandas
+openpyxl
+pytest
+
+# Planned (uncomment as each stage is built)
+# sentence-transformers   # MiniLM embeddings for RAG
+# faiss-cpu               # vector index for RAG
+# transformers
+# peft                    # LoRA / QLoRA
+# trl                     # SFT trainer
+# bitsandbytes            # 4-bit quantisation for QLoRA
+# datasets

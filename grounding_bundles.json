@@ -1,0 +1,2119 @@
+[
+  {
+    "trigger_id": "T01",
+    "trigger": "Microgravity",
+    "trigger_category": "Physical",
+    "mechanism": "Vestibular conflict; fluid redistribution; muscle/bone atrophy",
+    "symptoms": [
+      {
+        "id": "S09",
+        "symptom": "Slowed psychomotor performance",
+        "clinical_label": "Space fog",
+        "category": "Cognitive"
+      },
+      {
+        "id": "S10",
+        "symptom": "Reduced sleep duration",
+        "clinical_label": "Sleep disturbance",
+        "category": "Sleep"
+      }
+    ],
+    "intervention_id": "I18",
+    "intervention": "Exercise regimen",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mandatory 2h/day exercise protocol",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I06 Mission-specific simulation (VR / full-scale)",
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P03",
+      "P05"
+    ]
+  },
+  {
+    "trigger_id": "T02",
+    "trigger": "Cosmic radiation (GCR/HZE)",
+    "trigger_category": "Physical",
+    "mechanism": "DNA damage; hippocampal neuron loss; PFC impairment",
+    "symptoms": [
+      {
+        "id": "S07",
+        "symptom": "Memory impairment",
+        "clinical_label": "Neurocognitive decline",
+        "category": "Cognitive"
+      },
+      {
+        "id": "S08",
+        "symptom": "Executive dysfunction",
+        "clinical_label": "Prefrontal impairment",
+        "category": "Cognitive"
+      }
+    ],
+    "intervention_id": "I78",
+    "intervention": "WinSCAT neurocognitive monthly assessment",
+    "intervention_category": "Monitoring / Cognitive",
+    "delivery_method": "Space Flight Cognitive Assessment Tool for Windows; monthly administration; compared to individual pre-mission baseline; sensitive to severe cognitive changes (injury, toxin exposure)",
+    "evidence_strength": "Moderate (validated tool; not sensitive to daily fatigue fluctuations)",
+    "alternative_interventions": [
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)",
+      "I50 Neurological biomarker monitoring (NfL, GFAP blood sampling)",
+      "I09 Personalized multimedia content"
+    ],
+    "sources": [
+      "P02",
+      "P50"
+    ]
+  },
+  {
+    "trigger_id": "T03",
+    "trigger": "Noise from life-support equipment",
+    "trigger_category": "Physical",
+    "mechanism": "Continuous noise disrupts sleep architecture",
+    "symptoms": [
+      {
+        "id": "S10",
+        "symptom": "Reduced sleep duration",
+        "clinical_label": "Sleep disturbance",
+        "category": "Sleep"
+      },
+      {
+        "id": "S11",
+        "symptom": "Poor sleep quality / fragmentation",
+        "clinical_label": "Insomnia / REM disruption",
+        "category": "Sleep"
+      }
+    ],
+    "intervention_id": "I54",
+    "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+    "evidence_strength": "Moderate-High (CBT-I gold standard on Earth; spaceflight adaptation in development)",
+    "alternative_interventions": [
+      "I52 Sleep deprivation tolerance training + PER3 genotype screening",
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)"
+    ],
+    "sources": [
+      "P02",
+      "P22",
+      "P29"
+    ]
+  },
+  {
+    "trigger_id": "T04",
+    "trigger": "Light-dark cycle disruption",
+    "trigger_category": "Physical",
+    "mechanism": "Loss of zeitgeber \u2192 melatonin dysregulation",
+    "symptoms": [
+      {
+        "id": "S02",
+        "symptom": "Depressive symptoms",
+        "clinical_label": "Subsyndromal / MDD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S10",
+        "symptom": "Reduced sleep duration",
+        "clinical_label": "Sleep disturbance",
+        "category": "Sleep"
+      }
+    ],
+    "intervention_id": "I20",
+    "intervention": "Light therapy / circadian management",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Blue-light adjustable LED systems",
+    "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I48 Blue/green LED circadian lighting system (ISS SSLA: 3 modes)",
+      "I51 Circadian-based interventions for neurodegenerative prevention (light, exercise, melatonin)",
+      "I54 Sleep CBT (CBT-I) adapted for spaceflight delivery"
+    ],
+    "sources": [
+      "P02",
+      "P03"
+    ]
+  },
+  {
+    "trigger_id": "T05",
+    "trigger": "Vibration / launch stress",
+    "trigger_category": "Physical",
+    "mechanism": "Spinal / musculoskeletal loading; acute anxiety",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S09",
+        "symptom": "Slowed psychomotor performance",
+        "clinical_label": "Space fog",
+        "category": "Cognitive"
+      }
+    ],
+    "intervention_id": "I14",
+    "intervention": "Bull sessions / unguided crew debriefs",
+    "intervention_category": "Social",
+    "delivery_method": "Self-facilitated group discussion",
+    "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P03"
+    ]
+  },
+  {
+    "trigger_id": "T06",
+    "trigger": "Confinement",
+    "trigger_category": "Environmental",
+    "mechanism": "Limited territory \u2192 territoriality; privacy loss",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S17",
+        "symptom": "Sensory illusions",
+        "clinical_label": "Perceptual distortion",
+        "category": "Perceptual"
+      }
+    ],
+    "intervention_id": "I06",
+    "intervention": "Mission-specific simulation (VR / full-scale)",
+    "intervention_category": "Training",
+    "delivery_method": "Immersive simulation environments",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I47 ESA CAVES underground field training (12-day immersive analog)",
+      "I09 Personalized multimedia content",
+      "I14 Bull sessions / unguided crew debriefs"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P04",
+      "P05"
+    ]
+  },
+  {
+    "trigger_id": "T07",
+    "trigger": "Isolation from Earth",
+    "trigger_category": "Environmental",
+    "mechanism": "Loss of usual sensory influx; social deprivation",
+    "symptoms": [
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S02",
+        "symptom": "Depressive symptoms",
+        "clinical_label": "Subsyndromal / MDD",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I41",
+    "intervention": "ANSIBLE (social interaction support toolset for human-human and human-AI interaction)",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Communication support platform: shared experiences; cultural rituals; memory sharing; human-virtual agent interaction",
+    "evidence_strength": "Moderate (significant user variation; individual preferences dominant)",
+    "alternative_interventions": [
+      "I06 Mission-specific simulation (VR / full-scale)",
+      "I07 Weekly private conference with psychologist",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P04",
+      "P10"
+    ]
+  },
+  {
+    "trigger_id": "T08",
+    "trigger": "Monotony / Routine",
+    "trigger_category": "Environmental",
+    "mechanism": "CNS asthenization; reduced cortical arousal",
+    "symptoms": [
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I53",
+    "intervention": "Tai Chi / mind-body movement practice (microgravity-adapted)",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Self-administered; 20\u201330 min sessions; demonstrated feasibility in Shenzhou-10/11",
+    "evidence_strength": "Moderate (EEG shows reduced low-frequency activity; antagonizes sleep deprivation effects)",
+    "alternative_interventions": [
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation",
+      "I19 Leisure time structuring",
+      "I30 Care packages and surprise supply deliveries"
+    ],
+    "sources": [
+      "P01",
+      "P04",
+      "P29"
+    ]
+  },
+  {
+    "trigger_id": "T09",
+    "trigger": "Lack of privacy",
+    "trigger_category": "Environmental",
+    "mechanism": "Violation of personal space \u2192 anxiety & aggression",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S24",
+        "symptom": "Hostility / Aggression",
+        "clinical_label": "Interpersonal conflict",
+        "category": "Interpersonal"
+      }
+    ],
+    "intervention_id": "I14",
+    "intervention": "Bull sessions / unguided crew debriefs",
+    "intervention_category": "Social",
+    "delivery_method": "Self-facilitated group discussion",
+    "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P04"
+    ]
+  },
+  {
+    "trigger_id": "T10",
+    "trigger": "Polar night / darkness (analog)",
+    "trigger_category": "Environmental",
+    "mechanism": "Melatonin excess \u2192 Seasonal Affective Disorder",
+    "symptoms": [
+      {
+        "id": "S02",
+        "symptom": "Depressive symptoms",
+        "clinical_label": "Subsyndromal / MDD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S10",
+        "symptom": "Reduced sleep duration",
+        "clinical_label": "Sleep disturbance",
+        "category": "Sleep"
+      }
+    ],
+    "intervention_id": "I20",
+    "intervention": "Light therapy / circadian management",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Blue-light adjustable LED systems",
+    "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I53 Tai Chi / mind-body movement practice (microgravity-adapted)",
+      "I48 Blue/green LED circadian lighting system (ISS SSLA: 3 modes)",
+      "I51 Circadian-based interventions for neurodegenerative prevention (light, exercise, melatonin)"
+    ],
+    "sources": [
+      "P02",
+      "P03"
+    ]
+  },
+  {
+    "trigger_id": "T11",
+    "trigger": "Communication delay",
+    "trigger_category": "Mission",
+    "mechanism": "Loss of real-time social support; mission autonomy increases",
+    "symptoms": [
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I21",
+    "intervention": "CAPCOM buddy system",
+    "intervention_category": "Social",
+    "delivery_method": "Former astronaut as dedicated communicator",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I44 Astronaut-trained in-crew psychologist (in-person, no latency)",
+      "I67 VR-delivered asynchronous CBT (cognitive-behavioural formulation)",
+      "I41 ANSIBLE (social interaction support toolset for human-human and human-AI interaction)"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P05"
+    ]
+  },
+  {
+    "trigger_id": "T12",
+    "trigger": "Mission duration",
+    "trigger_category": "Mission",
+    "mechanism": "Cumulative stress accumulation; monotony deepens",
+    "symptoms": [],
+    "intervention_id": "I49",
+    "intervention": "Personalized on-orbit work-rest schedule with nap integration",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission scheduling tool; personalized sleep timing autonomy; monitored short naps",
+    "evidence_strength": "Moderate-High (NASA scheduling dashboard development; Chinese astronaut feedback)",
+    "alternative_interventions": [
+      "I52 Sleep deprivation tolerance training + PER3 genotype screening"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P29"
+    ]
+  },
+  {
+    "trigger_id": "T13",
+    "trigger": "Mission phase \u2013 Q3 phenomenon",
+    "trigger_category": "Mission",
+    "mechanism": "Psychological energy depletion after halfway point",
+    "symptoms": [
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I57",
+    "intervention": "Proactive intervention at the 4\u20136 month critical window (before deprivation-disruption transition)",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Scheduled milestone event + psychological conference + social reinforcement; coach/mission-support role",
+    "evidence_strength": "High (HI-SEAS data identifies 4-6 months as most critical window; confirmed across 3 missions)",
+    "alternative_interventions": [
+      "I14 Bull sessions / unguided crew debriefs",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I07 Weekly private conference with psychologist"
+    ],
+    "sources": [
+      "P01",
+      "P04",
+      "P43"
+    ]
+  },
+  {
+    "trigger_id": "T14",
+    "trigger": "High workload / overload",
+    "trigger_category": "Mission",
+    "mechanism": "Cognitive overload \u2192 errors; burnout",
+    "symptoms": [
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S06",
+        "symptom": "Concentration deficits",
+        "clinical_label": "Space Fog / Cognitive fatigue",
+        "category": "Cognitive"
+      }
+    ],
+    "intervention_id": "I32",
+    "intervention": "Workload scheduling & chronodeficiency planning",
+    "intervention_category": "Performance",
+    "delivery_method": "Mission scheduling tools; astronaut input on schedule",
+    "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I07 Weekly private conference with psychologist",
+      "I21 CAPCOM buddy system",
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)"
+    ],
+    "sources": [
+      "P01",
+      "P05",
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T15",
+    "trigger": "Unstructured free time",
+    "trigger_category": "Mission",
+    "mechanism": "Boredom + rumination; loss of purpose",
+    "symptoms": [
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S08",
+        "symptom": "Executive dysfunction",
+        "clinical_label": "Prefrontal impairment",
+        "category": "Cognitive"
+      }
+    ],
+    "intervention_id": "I32",
+    "intervention": "Workload scheduling & chronodeficiency planning",
+    "intervention_category": "Performance",
+    "delivery_method": "Mission scheduling tools; astronaut input on schedule",
+    "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I19 Leisure time structuring",
+      "I09 Personalized multimedia content",
+      "I30 Care packages and surprise supply deliveries"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T16",
+    "trigger": "Crew conflict",
+    "trigger_category": "Interpersonal",
+    "mechanism": "Competition for resources; personality clashes",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S24",
+        "symptom": "Hostility / Aggression",
+        "clinical_label": "Interpersonal conflict",
+        "category": "Interpersonal"
+      }
+    ],
+    "intervention_id": "I14",
+    "intervention": "Bull sessions / unguided crew debriefs",
+    "intervention_category": "Social",
+    "delivery_method": "Self-facilitated group discussion",
+    "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I58 Flexible idiosyncratic policies (personalized code of conduct allowing individual schedule variation)",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I02 Psychosocial education training (PET)"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P05"
+    ]
+  },
+  {
+    "trigger_id": "T17",
+    "trigger": "Cultural & language differences",
+    "trigger_category": "Interpersonal",
+    "mechanism": "Miscommunication; value conflicts; subgrouping",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S24",
+        "symptom": "Hostility / Aggression",
+        "clinical_label": "Interpersonal conflict",
+        "category": "Interpersonal"
+      }
+    ],
+    "intervention_id": "I02",
+    "intervention": "Psychosocial education training (PET)",
+    "intervention_category": "Training",
+    "delivery_method": "Group workshops; role-play",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I05 Social identity / intercultural training (ASPIRe)",
+      "I26 Multicultural awareness training",
+      "I46 ESA Human Behaviour and Performance (HBP) competency training"
+    ],
+    "sources": [
+      "P01",
+      "P05"
+    ]
+  },
+  {
+    "trigger_id": "T18",
+    "trigger": "Displacement of anger to ground crew",
+    "trigger_category": "Interpersonal",
+    "mechanism": "Intra-crew pressure released onto safe external target",
+    "symptoms": [
+      {
+        "id": "S24",
+        "symptom": "Hostility / Aggression",
+        "clinical_label": "Interpersonal conflict",
+        "category": "Interpersonal"
+      }
+    ],
+    "intervention_id": "I15",
+    "intervention": "Displacement awareness by MCC",
+    "intervention_category": "Social",
+    "delivery_method": "MCC training to accept displaced anger",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I14 Bull sessions / unguided crew debriefs",
+      "I10 Virtual Reality environments"
+    ],
+    "sources": [
+      "P01",
+      "P04"
+    ]
+  },
+  {
+    "trigger_id": "T19",
+    "trigger": "Leadership ambiguity",
+    "trigger_category": "Interpersonal",
+    "mechanism": "Unclear chain of command \u2192 decision-making friction",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S16",
+        "symptom": "Visual disturbances (phosphenes)",
+        "clinical_label": "VIIP / Radiation phosphenes",
+        "category": "Somatic"
+      }
+    ],
+    "intervention_id": "I27",
+    "intervention": "Leadership & command structure training",
+    "intervention_category": "Training",
+    "delivery_method": "Scenario-based leadership exercises",
+    "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I46 ESA Human Behaviour and Performance (HBP) competency training",
+      "I14 Bull sessions / unguided crew debriefs",
+      "I22 Art therapy / expressive activities"
+    ],
+    "sources": [
+      "P01",
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T20",
+    "trigger": "Separation from family",
+    "trigger_category": "Interpersonal",
+    "mechanism": "Loss of attachment figures; family stress feedback",
+    "symptoms": [
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S02",
+        "symptom": "Depressive symptoms",
+        "clinical_label": "Subsyndromal / MDD",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I77",
+    "intervention": "Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "15\u201320 min real-time video conference every 2 weeks; covers sleep, fatigue, crew relationships, mood, cognition, family, habitability",
+    "evidence_strength": "High (ISS standard since Shuttle-Mir; strong behavioral health evidence)",
+    "alternative_interventions": [
+      "I33 Family care support on ground",
+      "I07 Weekly private conference with psychologist",
+      "I17 Anxiolytics / Antidepressants"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P50"
+    ]
+  },
+  {
+    "trigger_id": "T21",
+    "trigger": "Neuroticism / low emotional stability",
+    "trigger_category": "Individual",
+    "mechanism": "Amplifies environmental stress effects",
+    "symptoms": [
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S02",
+        "symptom": "Depressive symptoms",
+        "clinical_label": "Subsyndromal / MDD",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I01",
+    "intervention": "Psychiatric/psychological screening",
+    "intervention_category": "Selection",
+    "delivery_method": "Psychometric tests (NEO-PI, Big Five, etc.)",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I03 Emotional competencies training (EC module)",
+      "I25 Select-in methodology (personality fit)",
+      "I43 Emotion regulation training (frontal asymmetry\u2013based; EI competency)"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P05"
+    ]
+  },
+  {
+    "trigger_id": "T22",
+    "trigger": "Introversion (under crowding)",
+    "trigger_category": "Individual",
+    "mechanism": "Introverts more stressed by crowding; less social support",
+    "symptoms": [
+      {
+        "id": "S09",
+        "symptom": "Slowed psychomotor performance",
+        "clinical_label": "Space fog",
+        "category": "Cognitive"
+      },
+      {
+        "id": "S25",
+        "symptom": "Social withdrawal / Territoriality",
+        "clinical_label": "Interpersonal avoidance",
+        "category": "Interpersonal"
+      }
+    ],
+    "intervention_id": "I09",
+    "intervention": "Personalized multimedia content",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Curated books, music, films, news",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I19 Leisure time structuring",
+      "I71 VR pre-flight motion sickness / spatial disorientation training",
+      "I58 Flexible idiosyncratic policies (personalized code of conduct allowing individual schedule variation)"
+    ],
+    "sources": [
+      "P04"
+    ]
+  },
+  {
+    "trigger_id": "T23",
+    "trigger": "Poor coping repertoire",
+    "trigger_category": "Individual",
+    "mechanism": "Reactive-only coping \u2192 overwhelm",
+    "symptoms": [
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S02",
+        "symptom": "Depressive symptoms",
+        "clinical_label": "Subsyndromal / MDD",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I01",
+    "intervention": "Psychiatric/psychological screening",
+    "intervention_category": "Selection",
+    "delivery_method": "Psychometric tests (NEO-PI, Big Five, etc.)",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I02 Psychosocial education training (PET)",
+      "I04 Proactive coping strategy training",
+      "I03 Emotional competencies training (EC module)"
+    ],
+    "sources": [
+      "P01",
+      "P02",
+      "P04",
+      "P05"
+    ]
+  },
+  {
+    "trigger_id": "T24",
+    "trigger": "Sensory deprivation",
+    "trigger_category": "Physical-Environmental",
+    "mechanism": "Loss of diverse sensory input \u2192 cortical downregulation",
+    "symptoms": [
+      {
+        "id": "S17",
+        "symptom": "Sensory illusions",
+        "clinical_label": "Perceptual distortion",
+        "category": "Perceptual"
+      },
+      {
+        "id": "S18",
+        "symptom": "Hallucinations (olfactory/visual)",
+        "clinical_label": "Psychotic-like symptoms",
+        "category": "Perceptual"
+      }
+    ],
+    "intervention_id": "I09",
+    "intervention": "Personalized multimedia content",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Curated books, music, films, news",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I10 Virtual Reality environments",
+      "I19 Leisure time structuring",
+      "I30 Care packages and surprise supply deliveries"
+    ],
+    "sources": [
+      "P02",
+      "P04"
+    ]
+  },
+  {
+    "trigger_id": "T25",
+    "trigger": "Poor habitat design / limited hygiene",
+    "trigger_category": "Habitability",
+    "mechanism": "Inadequate living standards \u2192 stress amplification",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S09",
+        "symptom": "Slowed psychomotor performance",
+        "clinical_label": "Space fog",
+        "category": "Cognitive"
+      }
+    ],
+    "intervention_id": "I28",
+    "intervention": "Habitat design countermeasures (windows, acoustics, privacy)",
+    "intervention_category": "Habitability",
+    "delivery_method": "Architectural + engineering design standards",
+    "evidence_strength": "High (habitability literature)",
+    "alternative_interventions": [
+      "I09 Personalized multimedia content",
+      "I19 Leisure time structuring",
+      "I14 Bull sessions / unguided crew debriefs"
+    ],
+    "sources": [
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T26",
+    "trigger": "Limited sleep facilities",
+    "trigger_category": "Habitability",
+    "mechanism": "Noise, light, vibration in sleep area \u2192 fragmented sleep",
+    "symptoms": [
+      {
+        "id": "S10",
+        "symptom": "Reduced sleep duration",
+        "clinical_label": "Sleep disturbance",
+        "category": "Sleep"
+      },
+      {
+        "id": "S11",
+        "symptom": "Poor sleep quality / fragmentation",
+        "clinical_label": "Insomnia / REM disruption",
+        "category": "Sleep"
+      }
+    ],
+    "intervention_id": "I28",
+    "intervention": "Habitat design countermeasures (windows, acoustics, privacy)",
+    "intervention_category": "Habitability",
+    "delivery_method": "Architectural + engineering design standards",
+    "evidence_strength": "High (habitability literature)",
+    "alternative_interventions": [
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)",
+      "I48 Blue/green LED circadian lighting system (ISS SSLA: 3 modes)"
+    ],
+    "sources": [
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T27",
+    "trigger": "Chronic vibration and noise exposure",
+    "trigger_category": "Habitability",
+    "mechanism": "CNS arousal; sleep disruption; stress potentiation",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S10",
+        "symptom": "Reduced sleep duration",
+        "clinical_label": "Sleep disturbance",
+        "category": "Sleep"
+      }
+    ],
+    "intervention_id": "I28",
+    "intervention": "Habitat design countermeasures (windows, acoustics, privacy)",
+    "intervention_category": "Habitability",
+    "delivery_method": "Architectural + engineering design standards",
+    "evidence_strength": "High (habitability literature)",
+    "alternative_interventions": [
+      "I12 Actigraphy / Oura ring",
+      "I18 Exercise regimen",
+      "I14 Bull sessions / unguided crew debriefs"
+    ],
+    "sources": [
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T28",
+    "trigger": "Limited lighting & illumination control",
+    "trigger_category": "Habitability",
+    "mechanism": "Inadequate light \u2192 SAD; circadian misalignment",
+    "symptoms": [
+      {
+        "id": "S02",
+        "symptom": "Depressive symptoms",
+        "clinical_label": "Subsyndromal / MDD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S10",
+        "symptom": "Reduced sleep duration",
+        "clinical_label": "Sleep disturbance",
+        "category": "Sleep"
+      }
+    ],
+    "intervention_id": "I29",
+    "intervention": "Optimized lighting systems (circadian lighting)",
+    "intervention_category": "Habitability",
+    "delivery_method": "Programmable LED systems mimicking Earth day-night cycle",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I28 Habitat design countermeasures (windows, acoustics, privacy)",
+      "I20 Light therapy / circadian management",
+      "I53 Tai Chi / mind-body movement practice (microgravity-adapted)"
+    ],
+    "sources": [
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T29",
+    "trigger": "Lack of windows / visual monotony",
+    "trigger_category": "Habitability",
+    "mechanism": "Absence of natural visual stimuli \u2192 sensory deprivation",
+    "symptoms": [
+      {
+        "id": "S08",
+        "symptom": "Executive dysfunction",
+        "clinical_label": "Prefrontal impairment",
+        "category": "Cognitive"
+      },
+      {
+        "id": "S17",
+        "symptom": "Sensory illusions",
+        "clinical_label": "Perceptual distortion",
+        "category": "Perceptual"
+      }
+    ],
+    "intervention_id": "I28",
+    "intervention": "Habitat design countermeasures (windows, acoustics, privacy)",
+    "intervention_category": "Habitability",
+    "delivery_method": "Architectural + engineering design standards",
+    "evidence_strength": "High (habitability literature)",
+    "alternative_interventions": [
+      "I09 Personalized multimedia content",
+      "I10 Virtual Reality environments",
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)"
+    ],
+    "sources": [
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T30",
+    "trigger": "Host-guest phenomenon (crew changeovers)",
+    "trigger_category": "Mission",
+    "mechanism": "New crew disrupts established group norms & dynamics",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S16",
+        "symptom": "Visual disturbances (phosphenes)",
+        "clinical_label": "VIIP / Radiation phosphenes",
+        "category": "Somatic"
+      }
+    ],
+    "intervention_id": "I14",
+    "intervention": "Bull sessions / unguided crew debriefs",
+    "intervention_category": "Social",
+    "delivery_method": "Self-facilitated group discussion",
+    "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
+    "sources": [
+      "P01",
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T31",
+    "trigger": "System & mission complexity",
+    "trigger_category": "Mission",
+    "mechanism": "Complex human-technology interaction under stress \u2192 errors",
+    "symptoms": [
+      {
+        "id": "S06",
+        "symptom": "Concentration deficits",
+        "clinical_label": "Space Fog / Cognitive fatigue",
+        "category": "Cognitive"
+      },
+      {
+        "id": "S33",
+        "symptom": "Incapacity for work / impaired performance",
+        "clinical_label": "Work incapacity",
+        "category": "Performance"
+      }
+    ],
+    "intervention_id": "I31",
+    "intervention": "Human factors engineering of interfaces",
+    "intervention_category": "Performance",
+    "delivery_method": "Evidence-based cockpit/module design; clear displays; redundant alarms",
+    "evidence_strength": "High (70% aviation accidents are human factors)",
+    "alternative_interventions": [
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)",
+      "I39 Hormone / neurotrophic support (alendronate, testosterone)",
+      "I42 Optimized exercise protocol (interval aerobic > continuous low-intensity for neurocognition)"
+    ],
+    "sources": [
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T32",
+    "trigger": "High & low workload extremes",
+    "trigger_category": "Performance",
+    "mechanism": "Both overload and underload degrade performance (inverted U)",
+    "symptoms": [
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I42",
+    "intervention": "Optimized exercise protocol (interval aerobic > continuous low-intensity for neurocognition)",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Interval aerobic training (aerobic-anaerobic zone); 2h/day mandatory but protocol-adaptive",
+    "evidence_strength": "High (running > bicycling for prefrontal cortex; interval > continuous for cognitive outcomes)",
+    "alternative_interventions": [
+      "I32 Workload scheduling & chronodeficiency planning",
+      "I70 VR exergaming (exercise + VR combined)",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly"
+    ],
+    "sources": [
+      "P06",
+      "P10"
+    ]
+  },
+  {
+    "trigger_id": "T33",
+    "trigger": "Multicultural crew factors (nationality, religion, values)",
+    "trigger_category": "Interpersonal",
+    "mechanism": "Value clashes + communication style differences \u2192 conflict",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S24",
+        "symptom": "Hostility / Aggression",
+        "clinical_label": "Interpersonal conflict",
+        "category": "Interpersonal"
+      }
+    ],
+    "intervention_id": "I26",
+    "intervention": "Multicultural awareness training",
+    "intervention_category": "Training",
+    "delivery_method": "Debrief-based case studies; simulations",
+    "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I14 Bull sessions / unguided crew debriefs",
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction"
+    ],
+    "sources": [
+      "P06"
+    ]
+  },
+  {
+    "trigger_id": "T34",
+    "trigger": "Composite stressor synergy (LSCS)",
+    "trigger_category": "Environmental",
+    "mechanism": "Combined stressors produce non-linear amplification: neurological damage more severe than sum of single stressors",
+    "symptoms": [
+      {
+        "id": "S38",
+        "symptom": "Neuroplasticity disruption / hippocampal atrophy",
+        "clinical_label": "Stress-induced neuroplasticity impairment",
+        "category": "Neurobiological"
+      },
+      {
+        "id": "S39",
+        "symptom": "HPA axis dysregulation / cortisol elevation",
+        "clinical_label": "Hypothalamic-pituitary-adrenal axis dysfunction",
+        "category": "Neurobiological"
+      }
+    ],
+    "intervention_id": "I39",
+    "intervention": "Hormone / neurotrophic support (alendronate, testosterone)",
+    "intervention_category": "Pharmacological",
+    "delivery_method": "Medical prescription via flight surgeon; self-administered per protocol",
+    "evidence_strength": "Moderate (HDBR study: improved cognitive activity + emotional regulation)",
+    "alternative_interventions": [
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)",
+      "I38 Neuroplasticity monitoring (EEG + voice + actigraphy)",
+      "I78 WinSCAT neurocognitive monthly assessment"
+    ],
+    "sources": [
+      "P07"
+    ]
+  },
+  {
+    "trigger_id": "T35",
+    "trigger": "Chronic noise \u2192 HPA axis activation",
+    "trigger_category": "Physical",
+    "mechanism": "Noise annoyance \u2192 HPA activation \u2192 cortisol elevation \u2192 depressive neurochemistry (serotonin/dopamine dysregulation)",
+    "symptoms": [
+      {
+        "id": "S39",
+        "symptom": "HPA axis dysregulation / cortisol elevation",
+        "clinical_label": "Hypothalamic-pituitary-adrenal axis dysfunction",
+        "category": "Neurobiological"
+      },
+      {
+        "id": "S02",
+        "symptom": "Depressive symptoms",
+        "clinical_label": "Subsyndromal / MDD",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I20",
+    "intervention": "Light therapy / circadian management",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Blue-light adjustable LED systems",
+    "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I53 Tai Chi / mind-body movement practice (microgravity-adapted)",
+      "I07 Weekly private conference with psychologist",
+      "I08 Family video conferences"
+    ],
+    "sources": [
+      "P02",
+      "P03",
+      "P07"
+    ]
+  },
+  {
+    "trigger_id": "T36",
+    "trigger": "Nature/biophilic deprivation (Earth-out-of-view)",
+    "trigger_category": "Environmental",
+    "mechanism": "Loss of restorative natural stimuli \u2192 attentional depletion; absence of evolutionary stress-recovery cues",
+    "symptoms": [
+      {
+        "id": "S40",
+        "symptom": "Nature-deficit distress / biophilic deprivation",
+        "clinical_label": "Restorative environment withdrawal",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I34",
+    "intervention": "Biophilic VR nature environments (immersive)",
+    "intervention_category": "Behavioral",
+    "delivery_method": "VR headset; 360\u00b0 nature scenes; natural soundscapes",
+    "evidence_strength": "High (stress/anxiety reduction confirmed; physiological correlates)",
+    "alternative_interventions": [
+      "I37 Digital nature images and natural audio (passive)",
+      "I36 Indoor plants / spacecraft greenhouse gardening",
+      "I69 VR Earthscapes / self-transcendent emotion induction"
+    ],
+    "sources": [
+      "P10",
+      "P18"
+    ]
+  },
+  {
+    "trigger_id": "T37",
+    "trigger": "Sex-based differential stress vulnerability",
+    "trigger_category": "Individual",
+    "mechanism": "Hormonal differences (estrogen modulates HPA); sex differences in coping strategy and emotional regulation",
+    "symptoms": [
+      {
+        "id": "S44",
+        "symptom": "Gender-differentiated stress response",
+        "clinical_label": "Sex-moderated stress reactivity",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I07",
+    "intervention": "Weekly private conference with psychologist",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Real-time video; audio link",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I17 Anxiolytics / Antidepressants",
+      "I44 Astronaut-trained in-crew psychologist (in-person, no latency)",
+      "I59 Probiotic / psychobiotic supplementation"
+    ],
+    "sources": [
+      "P01",
+      "P04",
+      "P07",
+      "P09"
+    ]
+  },
+  {
+    "trigger_id": "T38",
+    "trigger": "Prolonged HDBR / simulated weightlessness",
+    "trigger_category": "Physical",
+    "mechanism": "Headward fluid shifts + inactivity + circadian disruption \u2192 somatic anxiety; frontal EEG asymmetry changes",
+    "symptoms": [
+      {
+        "id": "S09",
+        "symptom": "Slowed psychomotor performance",
+        "clinical_label": "Space fog",
+        "category": "Cognitive"
+      },
+      {
+        "id": "S10",
+        "symptom": "Reduced sleep duration",
+        "clinical_label": "Sleep disturbance",
+        "category": "Sleep"
+      }
+    ],
+    "intervention_id": "I38",
+    "intervention": "Neuroplasticity monitoring (EEG + voice + actigraphy)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "On-orbit EEG system (portable); voice frequency analysis; frontal asymmetry tracking",
+    "evidence_strength": "Moderate (EEG spatial resolution limited; validated in HDBR and ISS analog contexts)",
+    "alternative_interventions": [
+      "I43 Emotion regulation training (frontal asymmetry\u2013based; EI competency)",
+      "I12 Actigraphy / Oura ring",
+      "I18 Exercise regimen"
+    ],
+    "sources": [
+      "P07",
+      "P09"
+    ]
+  },
+  {
+    "trigger_id": "T39",
+    "trigger": "Combined sensory + social monotony",
+    "trigger_category": "Environmental",
+    "mechanism": "Absence of novel sensory input AND novel social interactions compounds CNS downregulation beyond single monotony",
+    "symptoms": [
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S26",
+        "symptom": "Boredom / Monotony distress",
+        "clinical_label": "Monotony syndrome",
+        "category": "Interpersonal"
+      }
+    ],
+    "intervention_id": "I19",
+    "intervention": "Leisure time structuring",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission schedule includes free time blocks",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I30 Care packages and surprise supply deliveries",
+      "I34 Biophilic VR nature environments (immersive)",
+      "I37 Digital nature images and natural audio (passive)"
+    ],
+    "sources": [
+      "P01",
+      "P10"
+    ]
+  },
+  {
+    "trigger_id": "T40",
+    "trigger": "Elevated CO2 in sealed habitat (>0.4\u20130.5%)",
+    "trigger_category": "Environmental",
+    "mechanism": "CO2 exhalation in closed space accumulates; direct CNS suppression at subclinical levels (0.4\u20130.5%)",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S06",
+        "symptom": "Concentration deficits",
+        "clinical_label": "Space Fog / Cognitive fatigue",
+        "category": "Cognitive"
+      }
+    ],
+    "intervention_id": "I13",
+    "intervention": "Cognitive self-assessment (WinSCAT, MRAB)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "Computerized tests on personal device",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I14 Bull sessions / unguided crew debriefs",
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction"
+    ],
+    "sources": [
+      "P01",
+      "P22"
+    ]
+  },
+  {
+    "trigger_id": "T41",
+    "trigger": "Combined isolation-confinement synergy (IC\u00d7E amplification)",
+    "trigger_category": "Physical",
+    "mechanism": "Isolation and confinement mutually reinforce each other; extremeness amplifies individual vulnerabilities",
+    "symptoms": [
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I45",
+    "intervention": "Guided meditation / mindfulness sessions for acute stress reduction",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "In-person or asynchronous audio/video; 15-minute structured sessions",
+    "evidence_strength": "High (significantly reduces HR, BP, PSQ scores in analog simulation)",
+    "alternative_interventions": [
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I07 Weekly private conference with psychologist",
+      "I21 CAPCOM buddy system"
+    ],
+    "sources": [
+      "P11",
+      "P22"
+    ]
+  },
+  {
+    "trigger_id": "T42",
+    "trigger": "Acute emergency / unexpected critical event",
+    "trigger_category": "Mission",
+    "mechanism": "Unplanned events disrupt routine; require rapid problem-solving under cognitive load; sympathetic activation",
+    "symptoms": [
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I45",
+    "intervention": "Guided meditation / mindfulness sessions for acute stress reduction",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "In-person or asynchronous audio/video; 15-minute structured sessions",
+    "evidence_strength": "High (significantly reduces HR, BP, PSQ scores in analog simulation)",
+    "alternative_interventions": [
+      "I44 Astronaut-trained in-crew psychologist (in-person, no latency)",
+      "I68 Passive / continuous physiological monitoring (Astroskin-type biovest)",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly"
+    ],
+    "sources": [
+      "P11",
+      "P23"
+    ]
+  },
+  {
+    "trigger_id": "T43",
+    "trigger": "CSF redistribution / intracranial pressure increase (microgravity)",
+    "trigger_category": "Physical",
+    "mechanism": "Microgravity \u2192 cephalad fluid shift \u2192 CSF accumulation \u2192 ICP elevation \u2192 ventricular enlargement; SANS risk",
+    "symptoms": [
+      {
+        "id": "S16",
+        "symptom": "Visual disturbances (phosphenes)",
+        "clinical_label": "VIIP / Radiation phosphenes",
+        "category": "Somatic"
+      },
+      {
+        "id": "S49",
+        "symptom": "Structural CNS changes (ventricular enlargement, white matter alterations, CSF shift)",
+        "clinical_label": "Spaceflight-Associated Neurological Changes",
+        "category": "Neurological"
+      }
+    ],
+    "intervention_id": "I50",
+    "intervention": "Neurological biomarker monitoring (NfL, GFAP blood sampling)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "Periodic blood sampling; in-mission analysis capability required",
+    "evidence_strength": "Moderate (emerging; validated post-flight; in-mission feasibility being developed)",
+    "alternative_interventions": [
+      "I51 Circadian-based interventions for neurodegenerative prevention (light, exercise, melatonin)",
+      "I68 Passive / continuous physiological monitoring (Astroskin-type biovest)"
+    ],
+    "sources": [
+      "P27"
+    ]
+  },
+  {
+    "trigger_id": "T44",
+    "trigger": "Earth-out-of-view (no visible Earth in deep space transit)",
+    "trigger_category": "Environmental",
+    "mechanism": "Loss of visual Earth contact removes emotional anchor; increases perceived danger distance; reduces salutogenic overview effect",
+    "symptoms": [
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I07",
+    "intervention": "Weekly private conference with psychologist",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Real-time video; audio link",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I19 Leisure time structuring",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I30 Care packages and surprise supply deliveries"
+    ],
+    "sources": [
+      "P01",
+      "P04",
+      "P27"
+    ]
+  },
+  {
+    "trigger_id": "T45",
+    "trigger": "Sudden schedule disruption (13% of ISS days affected)",
+    "trigger_category": "Mission",
+    "mechanism": "Unexpected task insertions disrupt sleep schedules; fatigue accumulates; workload spikes during time-critical events",
+    "symptoms": [
+      {
+        "id": "S10",
+        "symptom": "Reduced sleep duration",
+        "clinical_label": "Sleep disturbance",
+        "category": "Sleep"
+      },
+      {
+        "id": "S11",
+        "symptom": "Poor sleep quality / fragmentation",
+        "clinical_label": "Insomnia / REM disruption",
+        "category": "Sleep"
+      }
+    ],
+    "intervention_id": "I49",
+    "intervention": "Personalized on-orbit work-rest schedule with nap integration",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission scheduling tool; personalized sleep timing autonomy; monitored short naps",
+    "evidence_strength": "Moderate-High (NASA scheduling dashboard development; Chinese astronaut feedback)",
+    "alternative_interventions": [
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)",
+      "I48 Blue/green LED circadian lighting system (ISS SSLA: 3 modes)"
+    ],
+    "sources": [
+      "P29"
+    ]
+  },
+  {
+    "trigger_id": "T46",
+    "trigger": "Cumulative coping resource depletion (chronic ICE stress)",
+    "trigger_category": "Mission",
+    "mechanism": "Continuous chronic stressors consume finite psychological and physiological reserves; no replenishment without genuine recovery",
+    "symptoms": [
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S53",
+        "symptom": "Psychological hibernation (global coping reduction)",
+        "clinical_label": "Adaptive hypoactivation / salutogenic withdrawal",
+        "category": "Behavioral/Adaptive"
+      }
+    ],
+    "intervention_id": "I56",
+    "intervention": "Multimodal biobehavioral stress monitoring (cortisol/hair, dopamine/serotonin/urine, wearables, PSQ)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "Monthly hair samples; bimonthly urine; wrist wearables for sleep/RHR/activity; weekly self-report VAS",
+    "evidence_strength": "High (validated across 3 HI-SEAS 8-12 month missions; N=18; multivariate integration)",
+    "alternative_interventions": [
+      "I57 Proactive intervention at the 4\u20136 month critical window (before deprivation-disruption transition)",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation",
+      "I58 Flexible idiosyncratic policies (personalized code of conduct allowing individual schedule variation)"
+    ],
+    "sources": [
+      "P42",
+      "P43"
+    ]
+  },
+  {
+    "trigger_id": "T47",
+    "trigger": "Insufficient serotonergic/dopaminergic stimulation (sensory-social monotony)",
+    "trigger_category": "Environmental",
+    "mechanism": "Monotonous, low-novelty environment fails to activate mesolimbic reward circuits; cortisol from stress further depletes serotonin via accelerated catabolism",
+    "symptoms": [
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S54",
+        "symptom": "Dopamine and serotonin depletion (ICE-induced)",
+        "clinical_label": "Hyposerotonergic / hypodopaminergic state",
+        "category": "Neurochemical"
+      }
+    ],
+    "intervention_id": "I19",
+    "intervention": "Leisure time structuring",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission schedule includes free time blocks",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I30 Care packages and surprise supply deliveries",
+      "I34 Biophilic VR nature environments (immersive)",
+      "I37 Digital nature images and natural audio (passive)"
+    ],
+    "sources": [
+      "P01",
+      "P43"
+    ]
+  },
+  {
+    "trigger_id": "T48",
+    "trigger": "Spaceflight radiation \u2192 gut microbiome disruption",
+    "trigger_category": "Physical",
+    "mechanism": "HZE particles \u2192 intestinal lining damage \u2192 microbial composition shift \u2192 immune dysregulation; circadian rhythm disruption amplifies radiation susceptibility in gut (mouse model: abnormal light \u2192 altered microbiome + increased radiation sensitivity)",
+    "symptoms": [
+      {
+        "id": "S57",
+        "symptom": "Gut microbiome dysbiosis (spaceflight-associated)",
+        "clinical_label": "Spaceflight gut dysbiosis syndrome",
+        "category": "Neurobiological"
+      },
+      {
+        "id": "S59",
+        "symptom": "Spaceflight psychoneuroimmunological dysregulation",
+        "clinical_label": "Immune-neuropsychological coupling disorder",
+        "category": "Neurobiological"
+      }
+    ],
+    "intervention_id": "I60",
+    "intervention": "Routine gut microbiome monitoring (non-invasive biomarker surveillance)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "Regular fecal/saliva/urine biospecimen analysis; combined with self-report psychological assessments and blood biomarkers (cortisol, inflammatory cytokines, MMP8); non-invasive composite scoring for early neuropsychological risk detection",
+    "evidence_strength": "Moderate (proposed framework; MARS500 and ISS data support feasibility; full integration not yet standard)",
+    "alternative_interventions": [
+      "I59 Probiotic / psychobiotic supplementation",
+      "I61 Prebiotic dietary protocol (high-fiber, diverse food supply)",
+      "I62 Exercise as gut-barrier and BBB protective countermeasure"
+    ],
+    "sources": [
+      "P48"
+    ]
+  },
+  {
+    "trigger_id": "T49",
+    "trigger": "Circadian rhythm disruption \u2192 microbiome-mediated psychological risk",
+    "trigger_category": "Physical",
+    "mechanism": "16 sunrises/sunsets daily on ISS \u2192 cortisol/melatonin dysregulation \u2192 gut microbial composition shift \u2192 immune dysregulation \u2192 mood instability; disrupted clock genes (Per2, Cry2, Rorc) at cellular level",
+    "symptoms": [
+      {
+        "id": "S57",
+        "symptom": "Gut microbiome dysbiosis (spaceflight-associated)",
+        "clinical_label": "Spaceflight gut dysbiosis syndrome",
+        "category": "Neurobiological"
+      },
+      {
+        "id": "S60",
+        "symptom": "Prelaunch microbiome disruption / stress-induced dysbiosis",
+        "clinical_label": "Pre-mission microbial stress response",
+        "category": "Somatic"
+      }
+    ],
+    "intervention_id": "I64",
+    "intervention": "Pre-mission microbiome optimization (dietary + probiotic loading)",
+    "intervention_category": "Preparation",
+    "delivery_method": "4\u20138 weeks pre-launch: high-fiber prebiotic diet + probiotic course to build resilient microbiome baseline; reduces prelaunch stress microbiome disruption; documented: prelaunch stress disrupts Lactobacillus \u2014 optimization reduces vulnerability",
+    "evidence_strength": "Moderate (emerging; supported by prelaunch dysbiosis data; clinical framework for probiotic loading validated on Earth)",
+    "alternative_interventions": [
+      "I59 Probiotic / psychobiotic supplementation",
+      "I60 Routine gut microbiome monitoring (non-invasive biomarker surveillance)",
+      "I61 Prebiotic dietary protocol (high-fiber, diverse food supply)"
+    ],
+    "sources": [
+      "P48"
+    ]
+  },
+  {
+    "trigger_id": "T50",
+    "trigger": "Chronic stress \u2192 HPA hyperactivation \u2192 barrier integrity failure",
+    "trigger_category": "Physical",
+    "mechanism": "Sustained HPA activation \u2192 glucocorticoid excess \u2192 claudin-1 (gut) + claudin-5 (BBB) downregulation \u2192 leaky barriers \u2192 circulating inflammatory cytokines (IL-6, TNF-\u03b1) enter brain \u2192 neuroinflammation \u2192 depressive behavior; worsened by concurrent microbiome dysbiosis",
+    "symptoms": [
+      {
+        "id": "S58",
+        "symptom": "Blood-brain barrier (BBB) and gut barrier (GB) integrity compromise",
+        "clinical_label": "Stress-induced barrier permeability syndrome",
+        "category": "Neurobiological"
+      },
+      {
+        "id": "S39",
+        "symptom": "HPA axis dysregulation / cortisol elevation",
+        "clinical_label": "Hypothalamic-pituitary-adrenal axis dysfunction",
+        "category": "Neurobiological"
+      }
+    ],
+    "intervention_id": "I62",
+    "intervention": "Exercise as gut-barrier and BBB protective countermeasure",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mandatory exercise protocol with specific anti-inflammatory framing; regular aerobic exercise \u2192 enhances BBB astrocyte density + aquaporin-4 + anti-inflammatory cytokine profile; protects gut barrier; promotes healthy microbiome composition",
+    "evidence_strength": "High (established: exercise improves gut microbiome diversity; BBB protection via astrocyte/AQP4 upregulation confirmed)",
+    "alternative_interventions": [
+      "I63 Stress management to protect HPA-barrier integrity axis",
+      "I60 Routine gut microbiome monitoring (non-invasive biomarker surveillance)",
+      "I59 Probiotic / psychobiotic supplementation"
+    ],
+    "sources": [
+      "P48"
+    ]
+  },
+  {
+    "trigger_id": "T51",
+    "trigger": "Dietary restriction + monotonous space food \u2192 microbiome impoverishment",
+    "trigger_category": "Physical/Individual",
+    "mechanism": "Restricted variety of space food \u2192 reduced dietary fiber diversity \u2192 diminished short-chain fatty acid production \u2192 gut dysbiosis \u2192 reduced serotonin + GABA precursors + butyrate \u2192 mood/cognitive deterioration",
+    "symptoms": [
+      {
+        "id": "S57",
+        "symptom": "Gut microbiome dysbiosis (spaceflight-associated)",
+        "clinical_label": "Spaceflight gut dysbiosis syndrome",
+        "category": "Neurobiological"
+      },
+      {
+        "id": "S61",
+        "symptom": "Short-chain fatty acid (SCFA) depletion and neurotransmitter imbalance",
+        "clinical_label": "Microbiome-mediated neurotransmitter deficit",
+        "category": "Neurobiological"
+      }
+    ],
+    "intervention_id": "I61",
+    "intervention": "Prebiotic dietary protocol (high-fiber, diverse food supply)",
+    "intervention_category": "Nutritional",
+    "delivery_method": "Diverse prebiotic-rich food supply (fiber variety, fermented foods, polyphenols); scheduled dietary variety to support butyrate-producing bacteria; minimizes monotonous diet",
+    "evidence_strength": "Moderate (MARS500 dietary data; Earth studies: dietary fiber diversity \u2192 microbiome diversity \u2192 better mental health outcomes)",
+    "alternative_interventions": [
+      "I59 Probiotic / psychobiotic supplementation",
+      "I60 Routine gut microbiome monitoring (non-invasive biomarker surveillance)",
+      "I62 Exercise as gut-barrier and BBB protective countermeasure"
+    ],
+    "sources": [
+      "P48"
+    ]
+  },
+  {
+    "trigger_id": "T52",
+    "trigger": "650+ day mission duration (Mars round-trip)",
+    "trigger_category": "Mission",
+    "mechanism": "Mars round-trip estimated \u2265650 days \u2014 longer than any human has spent continuously in space (437 days max); cumulative stressor exposure exceeds all existing data; coping capacity boundaries pushed past validated range",
+    "symptoms": [
+      {
+        "id": "S65",
+        "symptom": "Subtle affective shifts insidiously undermining wellbeing and performance",
+        "clinical_label": "Subsyndromal mood drift",
+        "category": "Psychological"
+      }
+    ],
+    "intervention_id": "I65",
+    "intervention": "VR-based multimodal behavioural health assessment (functional cognitive testing)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "VR platform with functional 3D cognitive assessment tasks (executive function, visuospatial, sensorimotor); captures movement + performance in dynamic environments; multimodal data input to ML models for symptom prediction; covers domains vulnerable in LDSE (PFC, hippocampus, basal ganglia, striatal memory)",
+    "evidence_strength": "Moderate-High (emerging; Nesplora Aquarium: predicted depression/anxiety beyond classical methods; Thymia: speech + n-Back fusion improves depression diagnosis accuracy; Bayesian networks improve prediction further)",
+    "alternative_interventions": [
+      "I66 Passive leisure activity dashboard / VR usage tracking (self-monitoring)",
+      "I67 VR-delivered asynchronous CBT (cognitive-behavioural formulation)",
+      "I69 VR Earthscapes / self-transcendent emotion induction"
+    ],
+    "sources": [
+      "P25"
+    ]
+  },
+  {
+    "trigger_id": "T53",
+    "trigger": "Disappearing Earth / Earth-out-of-view phenomenon",
+    "trigger_category": "Mission",
+    "mechanism": "Progressive loss of Earth as visual reference point \u2192 loss of attachment anchor + salutogenic overview stimulus; documented as psychologically significant beyond LEO; worsens with increasing distance from Earth",
+    "symptoms": [
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S40",
+        "symptom": "Nature-deficit distress / biophilic deprivation",
+        "clinical_label": "Restorative environment withdrawal",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I69",
+    "intervention": "VR Earthscapes / self-transcendent emotion induction",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Immersive VR simulations of Earth-views (Earthscapes), natural scenes, and urban scenery; SIRIUS-21 analog: Earthscapes facilitate self-transcendent emotions during prolonged isolation; dynamic urban scenery valued after long isolation periods (Anderson et al., Mars analog studies); also: multisensory VR stimulation (Carulli 2019)",
+    "evidence_strength": "Moderate-High (biophilia literature + VR nature = stress reduction; Earthscapes in SIRIUS-21; Earth-gazing repeatedly associated with positive affect for ISS astronauts)",
+    "alternative_interventions": [
+      "I40 EARTH system (Emotional Activities Related to Health \u2013 VR positive psychology)",
+      "I07 Weekly private conference with psychologist",
+      "I30 Care packages and surprise supply deliveries"
+    ],
+    "sources": [
+      "P25"
+    ]
+  },
+  {
+    "trigger_id": "T54",
+    "trigger": "Career threat / monitoring stigma",
+    "trigger_category": "Organizational",
+    "mechanism": "Fear of career consequences from poor psychological assessment scores \u2192 impression management \u2192 systematic underreporting \u2192 monitoring data becomes unreliable; analog studies confirm constant self-report scores mid-mission",
+    "symptoms": [
+      {
+        "id": "S62",
+        "symptom": "Systematic underreporting of behavioural health concerns",
+        "clinical_label": "Impression management / career-protective concealment",
+        "category": "Behavioral"
+      },
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I66",
+    "intervention": "Passive leisure activity dashboard / VR usage tracking (self-monitoring)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "Automated dashboard tracking time distribution across VR leisure activities; compares to individual pre-flight baselines; reflective questions triggered by consistent deviations; sociometric tracking of virtual interaction patterns; primarily for crew self-use (not mission control)",
+    "evidence_strength": "Moderate (conceptual; computerised health dashboards previously trialled; ANSIBLE sociometric tracking piloted in Mars-520 analog)",
+    "alternative_interventions": [
+      "I72 Psychological safety framework for monitoring (informed consent + career-protection policy)",
+      "I65 VR-based multimodal behavioural health assessment (functional cognitive testing)",
+      "I07 Weekly private conference with psychologist"
+    ],
+    "sources": [
+      "P25"
+    ]
+  },
+  {
+    "trigger_id": "T55",
+    "trigger": "Food variety deprivation / packaged food monotony",
+    "trigger_category": "Environmental",
+    "mechanism": "Complete reliance on packaged, pre-processed food; no fresh food production system; limited variety leads to food fatigue and appetite reduction",
+    "symptoms": [
+      {
+        "id": "S03",
+        "symptom": "Apathy / Loss of motivation",
+        "clinical_label": "Asthenia",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S26",
+        "symptom": "Boredom / Monotony distress",
+        "clinical_label": "Monotony syndrome",
+        "category": "Interpersonal"
+      }
+    ],
+    "intervention_id": "I19",
+    "intervention": "Leisure time structuring",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission schedule includes free time blocks",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I30 Care packages and surprise supply deliveries",
+      "I34 Biophilic VR nature environments (immersive)",
+      "I37 Digital nature images and natural audio (passive)"
+    ],
+    "sources": [
+      "P01",
+      "P49"
+    ]
+  },
+  {
+    "trigger_id": "T56",
+    "trigger": "Inadequate hygiene and clothing resources",
+    "trigger_category": "Environmental",
+    "mechanism": "Same clothes worn for days (shirts 7d, underwear 2\u20133d); one towel per 5 days; exercise clothes accumulate odor; limited laundry capability; dignity and comfort compromise",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S69",
+        "symptom": "Hygiene-related discomfort / dignity stress",
+        "clinical_label": "Hygienic deprivation stress",
+        "category": "Psychosomatic"
+      }
+    ],
+    "intervention_id": "I14",
+    "intervention": "Bull sessions / unguided crew debriefs",
+    "intervention_category": "Social",
+    "delivery_method": "Self-facilitated group discussion",
+    "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
+    "sources": [
+      "P01",
+      "P49"
+    ]
+  },
+  {
+    "trigger_id": "T57",
+    "trigger": "Waste-related and hygiene odors",
+    "trigger_category": "Environmental",
+    "mechanism": "Odors from waste management system, body waste, and exercise clothing occupy enclosed ISS volume; no outdoor ventilation possible; directly associated with appetite loss",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S66",
+        "symptom": "Appetite loss / food aversion from environmental odors",
+        "clinical_label": "Olfactory-induced anorexia",
+        "category": "Psychosomatic"
+      }
+    ],
+    "intervention_id": "I14",
+    "intervention": "Bull sessions / unguided crew debriefs",
+    "intervention_category": "Social",
+    "delivery_method": "Self-facilitated group discussion",
+    "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
+    "sources": [
+      "P01",
+      "P49"
+    ]
+  },
+  {
+    "trigger_id": "T58",
+    "trigger": "Biophilic deprivation / absence of nature",
+    "trigger_category": "Environmental",
+    "mechanism": "Complete absence of natural stimuli (wind, rain, birdsong, fresh air, soil smell, organic textures) that human sensory systems are adapted to; creates diffuse but chronic psychological deficit",
+    "symptoms": [
+      {
+        "id": "S67",
+        "symptom": "Nature deficit distress / biophilic deprivation",
+        "clinical_label": "Biophilic deprivation syndrome",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S26",
+        "symptom": "Boredom / Monotony distress",
+        "clinical_label": "Monotony syndrome",
+        "category": "Interpersonal"
+      }
+    ],
+    "intervention_id": "I19",
+    "intervention": "Leisure time structuring",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission schedule includes free time blocks",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I73 Biophilic elements: plant-growing experiments and nature media",
+      "I30 Care packages and surprise supply deliveries",
+      "I34 Biophilic VR nature environments (immersive)"
+    ],
+    "sources": [
+      "P01",
+      "P49"
+    ]
+  },
+  {
+    "trigger_id": "T59",
+    "trigger": "Resupply dependency / supply chain failure risk",
+    "trigger_category": "Operational / Mission Context",
+    "mechanism": "Astronaut awareness that all life-support consumables (air, water, food) depend on Earth resupply; cargo failures have occurred (Progress M-27M 2015, CRS-7 2015); creates background existential anxiety",
+    "symptoms": [
+      {
+        "id": "S68",
+        "symptom": "Resupply anxiety / consumables scarcity fear",
+        "clinical_label": "Anticipatory resource anxiety",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S01",
+        "symptom": "Anxiety / Tension",
+        "clinical_label": "Adjustment Disorder / GAD",
+        "category": "Mood & Affect"
+      }
+    ],
+    "intervention_id": "I07",
+    "intervention": "Weekly private conference with psychologist",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Real-time video; audio link",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I21 CAPCOM buddy system",
+      "I17 Anxiolytics / Antidepressants",
+      "I44 Astronaut-trained in-crew psychologist (in-person, no latency)"
+    ],
+    "sources": [
+      "P01",
+      "P04",
+      "P49"
+    ]
+  },
+  {
+    "trigger_id": "T60",
+    "trigger": "Complex stowage and cargo transfer operations",
+    "trigger_category": "Operational",
+    "mechanism": "Dozens of pages of procedures for loading/unloading; center-of-mass calculations for disposal spacecraft; inadequate stowage volume and tracking; crew time consumed; frustration and cognitive load",
+    "symptoms": [
+      {
+        "id": "S05",
+        "symptom": "Irritability / Dysphoria",
+        "clinical_label": "Mood dysregulation",
+        "category": "Mood & Affect"
+      },
+      {
+        "id": "S06",
+        "symptom": "Concentration deficits",
+        "clinical_label": "Space Fog / Cognitive fatigue",
+        "category": "Cognitive"
+      }
+    ],
+    "intervention_id": "I45",
+    "intervention": "Guided meditation / mindfulness sessions for acute stress reduction",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "In-person or asynchronous audio/video; 15-minute structured sessions",
+    "evidence_strength": "High (significantly reduces HR, BP, PSQ scores in analog simulation)",
+    "alternative_interventions": [
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)",
+      "I07 Weekly private conference with psychologist"
+    ],
+    "sources": [
+      "P11",
+      "P49"
+    ]
+  },
+  {
+    "trigger_id": "T61",
+    "trigger": "Psychological stress \u2192 HPA axis activation \u2192 immune suppression",
+    "trigger_category": "Physiological / Psychological",
+    "mechanism": "ICE stressors elevate cortisol and catecholamines (epinephrine/norepinephrine) \u2192 T/NK cell functional suppression \u2192 Th2 cytokine shift \u2192 adaptive immunity compromise \u2192 viral reactivation; sympathetic nervous system overactivation in microgravity compounds this",
+    "symptoms": [
+      {
+        "id": "S70",
+        "symptom": "Immune dysregulation / adaptive immunity suppression",
+        "clinical_label": "Spaceflight-associated immune dysregulation (SAID)",
+        "category": "Psychosomatic"
+      },
+      {
+        "id": "S71",
+        "symptom": "Latent herpesvirus reactivation (VZV/EBV/CMV)",
+        "clinical_label": "Stress-induced viral reactivation",
+        "category": "Psychosomatic"
+      }
+    ],
+    "intervention_id": "I76",
+    "intervention": "Pre-flight immunological screening for personalized countermeasure planning",
+    "intervention_category": "Medical / Selection",
+    "delivery_method": "Immune panel (CBC/differential, CRP, IgE, latent virus seropositivity); allergy/hypersensitivity history; patch testing; pre-flight quarantine",
+    "evidence_strength": "Moderate-High (current ISS protocol; evidence for infectious disease risk reduction)",
+    "alternative_interventions": [
+      "I82 Immune-optimized dietary supplementation (omega-3, probiotics, vitamins, polyphenols)",
+      "I84 Beta-blocker therapy (propranolol) for stress-immune modulation",
+      "I80 Health Stabilization Program (HSP) \u2014 pre-flight quarantine and pathogen screening"
+    ],
+    "sources": [
+      "P50"
+    ]
+  },
+  {
+    "trigger_id": "T62",
+    "trigger": "Circadian disruption \u2192 immune dysregulation",
+    "trigger_category": "Physiological",
+    "mechanism": "T-cell subpopulations show pronounced circadian regulation via cortisol and catecholamines; disrupted sleep-wake cycles alter immune cell trafficking and function; chronic circadian misalignment worsens adaptive immune responses",
+    "symptoms": [
+      {
+        "id": "S70",
+        "symptom": "Immune dysregulation / adaptive immunity suppression",
+        "clinical_label": "Spaceflight-associated immune dysregulation (SAID)",
+        "category": "Psychosomatic"
+      },
+      {
+        "id": "S72",
+        "symptom": "Spaceflight-induced hypersensitivity reactions / allergic symptoms",
+        "clinical_label": "In-flight allergic sensitization",
+        "category": "Psychosomatic / Mood & Affect"
+      }
+    ],
+    "intervention_id": "I79",
+    "intervention": "Fatigue management and circadian alignment programme",
+    "intervention_category": "Behavioral / Fatigue Management",
+    "delivery_method": "Pre-flight sleep history assessment; medication titration protocols (hypnotics/alerting agents); light/dark schedule recommendations; jet lag management prior to launch",
+    "evidence_strength": "High (evidence-based; operational at NASA)",
+    "alternative_interventions": [
+      "I83 Structured exercise regimen (moderate aerobic + resistance) for immune maintenance",
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)"
+    ],
+    "sources": [
+      "P50"
+    ]
+  },
+  {
+    "trigger_id": "T63",
+    "trigger": "Nutritional inadequacy / low fruit and vegetable intake",
+    "trigger_category": "Physical",
+    "mechanism": "ISS food system dominated by meat/processed foods; low in fruits and vegetables; micronutrient insufficiencies (vitamins A, C, D, E; omega-3; polyphenols) impair immune function; hypocaloric nutrition increases inflammation",
+    "symptoms": [
+      {
+        "id": "S70",
+        "symptom": "Immune dysregulation / adaptive immunity suppression",
+        "clinical_label": "Spaceflight-associated immune dysregulation (SAID)",
+        "category": "Psychosomatic"
+      },
+      {
+        "id": "S71",
+        "symptom": "Latent herpesvirus reactivation (VZV/EBV/CMV)",
+        "clinical_label": "Stress-induced viral reactivation",
+        "category": "Psychosomatic"
+      }
+    ],
+    "intervention_id": "I76",
+    "intervention": "Pre-flight immunological screening for personalized countermeasure planning",
+    "intervention_category": "Medical / Selection",
+    "delivery_method": "Immune panel (CBC/differential, CRP, IgE, latent virus seropositivity); allergy/hypersensitivity history; patch testing; pre-flight quarantine",
+    "evidence_strength": "Moderate-High (current ISS protocol; evidence for infectious disease risk reduction)",
+    "alternative_interventions": [
+      "I82 Immune-optimized dietary supplementation (omega-3, probiotics, vitamins, polyphenols)",
+      "I84 Beta-blocker therapy (propranolol) for stress-immune modulation",
+      "I80 Health Stabilization Program (HSP) \u2014 pre-flight quarantine and pathogen screening"
+    ],
+    "sources": [
+      "P50"
+    ]
+  }
+]

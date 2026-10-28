@@ -1,0 +1,1009 @@
+[
+  {
+    "scenario_id": "PH1-1",
+    "mission_day": 20,
+    "pct_mission": 4.0,
+    "phase_id": "PH1",
+    "phase_name": "Initial Adaptation",
+    "dominant_emotional_state": "Euphoria, awe, novelty, initial disorientation",
+    "communication_tone": "Excited, frequent, detail-rich",
+    "critical_events": "Space Adaptation Syndrome onset; first EVA",
+    "stressors": [
+      {
+        "trigger_id": "T38",
+        "trigger": "Prolonged HDBR / simulated weightlessness",
+        "mechanism": "Headward fluid shifts + inactivity + circadian disruption → somatic anxiety; frontal EEG asymmetry changes",
+        "symptoms": [
+          "Slowed psychomotor performance",
+          "Reduced sleep duration"
+        ],
+        "intervention_id": "I18",
+        "intervention": "Exercise regimen",
+        "delivery_method": "Mandatory 2h/day exercise protocol",
+        "medication_note": "",
+        "sources": [
+          "P02",
+          "P03",
+          "P09"
+        ]
+      },
+      {
+        "trigger_id": "T01",
+        "trigger": "Microgravity",
+        "mechanism": "Vestibular conflict; fluid redistribution; muscle/bone atrophy",
+        "symptoms": [
+          "Slowed psychomotor performance",
+          "Reduced sleep duration"
+        ],
+        "intervention_id": "I18",
+        "intervention": "Exercise regimen",
+        "delivery_method": "Mandatory 2h/day exercise protocol",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P02",
+          "P03",
+          "P05"
+        ]
+      },
+      {
+        "trigger_id": "T05",
+        "trigger": "Vibration / launch stress",
+        "mechanism": "Spinal / musculoskeletal loading; acute anxiety",
+        "symptoms": [
+          "Irritability / Dysphoria",
+          "Slowed psychomotor performance"
+        ],
+        "intervention_id": "I45",
+        "intervention": "Guided meditation / mindfulness sessions for acute stress reduction",
+        "delivery_method": "In-person or asynchronous audio/video; 15-minute structured sessions",
+        "medication_note": "",
+        "sources": [
+          "P02",
+          "P03",
+          "P11"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH1-2",
+    "mission_day": 39,
+    "pct_mission": 7.8,
+    "phase_id": "PH1",
+    "phase_name": "Initial Adaptation",
+    "dominant_emotional_state": "Euphoria, awe, novelty, initial disorientation",
+    "communication_tone": "Excited, frequent, detail-rich",
+    "critical_events": "Space Adaptation Syndrome onset; first EVA",
+    "stressors": [
+      {
+        "trigger_id": "T03",
+        "trigger": "Noise from life-support equipment",
+        "mechanism": "Continuous noise disrupts sleep architecture",
+        "symptoms": [
+          "Reduced sleep duration",
+          "Poor sleep quality / fragmentation"
+        ],
+        "intervention_id": "I54",
+        "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+        "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+        "medication_note": "",
+        "sources": [
+          "P02",
+          "P22",
+          "P29"
+        ]
+      },
+      {
+        "trigger_id": "T38",
+        "trigger": "Prolonged HDBR / simulated weightlessness",
+        "mechanism": "Headward fluid shifts + inactivity + circadian disruption → somatic anxiety; frontal EEG asymmetry changes",
+        "symptoms": [
+          "Slowed psychomotor performance",
+          "Reduced sleep duration"
+        ],
+        "intervention_id": "I18",
+        "intervention": "Exercise regimen",
+        "delivery_method": "Mandatory 2h/day exercise protocol",
+        "medication_note": "",
+        "sources": [
+          "P02",
+          "P03",
+          "P09"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH1-3",
+    "mission_day": 7,
+    "pct_mission": 1.4,
+    "phase_id": "PH1",
+    "phase_name": "Initial Adaptation",
+    "dominant_emotional_state": "Euphoria, awe, novelty, initial disorientation",
+    "communication_tone": "Excited, frequent, detail-rich",
+    "critical_events": "Space Adaptation Syndrome onset; first EVA",
+    "stressors": [
+      {
+        "trigger_id": "T28",
+        "trigger": "Limited lighting & illumination control",
+        "mechanism": "Inadequate light → SAD; circadian misalignment",
+        "symptoms": [
+          "Depressive symptoms",
+          "Reduced sleep duration"
+        ],
+        "intervention_id": "I29",
+        "intervention": "Optimized lighting systems (circadian lighting)",
+        "delivery_method": "Programmable LED systems mimicking Earth day-night cycle",
+        "medication_note": "",
+        "sources": [
+          "P06"
+        ]
+      },
+      {
+        "trigger_id": "T22",
+        "trigger": "Introversion (under crowding)",
+        "mechanism": "Introverts more stressed by crowding; less social support",
+        "symptoms": [
+          "Slowed psychomotor performance",
+          "Social withdrawal / Territoriality"
+        ],
+        "intervention_id": "I58",
+        "intervention": "Flexible idiosyncratic policies (personalized code of conduct allowing individual schedule variation)",
+        "delivery_method": "Mission policy design; negotiated crew agreements for alone time and asynchronous schedules",
+        "medication_note": "",
+        "sources": [
+          "P04",
+          "P43"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH1-4",
+    "mission_day": 19,
+    "pct_mission": 3.8,
+    "phase_id": "PH1",
+    "phase_name": "Initial Adaptation",
+    "dominant_emotional_state": "Euphoria, awe, novelty, initial disorientation",
+    "communication_tone": "Excited, frequent, detail-rich",
+    "critical_events": "Space Adaptation Syndrome onset; first EVA",
+    "stressors": [
+      {
+        "trigger_id": "T38",
+        "trigger": "Prolonged HDBR / simulated weightlessness",
+        "mechanism": "Headward fluid shifts + inactivity + circadian disruption → somatic anxiety; frontal EEG asymmetry changes",
+        "symptoms": [
+          "Slowed psychomotor performance",
+          "Reduced sleep duration"
+        ],
+        "intervention_id": "I18",
+        "intervention": "Exercise regimen",
+        "delivery_method": "Mandatory 2h/day exercise protocol",
+        "medication_note": "",
+        "sources": [
+          "P02",
+          "P03",
+          "P09"
+        ]
+      },
+      {
+        "trigger_id": "T04",
+        "trigger": "Light-dark cycle disruption",
+        "mechanism": "Loss of zeitgeber → melatonin dysregulation",
+        "symptoms": [
+          "Depressive symptoms",
+          "Reduced sleep duration"
+        ],
+        "intervention_id": "I20",
+        "intervention": "Light therapy / circadian management",
+        "delivery_method": "Blue-light adjustable LED systems",
+        "medication_note": "",
+        "sources": [
+          "P02",
+          "P03"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH2-1",
+    "mission_day": 80,
+    "pct_mission": 16.0,
+    "phase_id": "PH2",
+    "phase_name": "Adjustment",
+    "dominant_emotional_state": "Settling in; routine establishment; some tension",
+    "communication_tone": "Businesslike; some humor; less novelty",
+    "critical_events": "First crew conflicts; workload peaks",
+    "stressors": [
+      {
+        "trigger_id": "T38",
+        "trigger": "Prolonged HDBR / simulated weightlessness",
+        "mechanism": "Headward fluid shifts + inactivity + circadian disruption → somatic anxiety; frontal EEG asymmetry changes",
+        "symptoms": [
+          "Slowed psychomotor performance",
+          "Reduced sleep duration"
+        ],
+        "intervention_id": "I18",
+        "intervention": "Exercise regimen",
+        "delivery_method": "Mandatory 2h/day exercise protocol",
+        "medication_note": "",
+        "sources": [
+          "P02",
+          "P03",
+          "P09"
+        ]
+      },
+      {
+        "trigger_id": "T27",
+        "trigger": "Chronic vibration and noise exposure",
+        "mechanism": "CNS arousal; sleep disruption; stress potentiation",
+        "symptoms": [
+          "Irritability / Dysphoria",
+          "Reduced sleep duration"
+        ],
+        "intervention_id": "I54",
+        "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+        "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+        "medication_note": "",
+        "sources": [
+          "P06",
+          "P22",
+          "P29"
+        ]
+      },
+      {
+        "trigger_id": "T32",
+        "trigger": "High & low workload extremes",
+        "mechanism": "Both overload and underload degrade performance (inverted U)",
+        "symptoms": [
+          "Apathy / Loss of motivation",
+          "Irritability / Dysphoria"
+        ],
+        "intervention_id": "I32",
+        "intervention": "Workload scheduling & chronodeficiency planning",
+        "delivery_method": "Mission scheduling tools; astronaut input on schedule",
+        "medication_note": "",
+        "sources": [
+          "P06"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH2-2",
+    "mission_day": 108,
+    "pct_mission": 21.6,
+    "phase_id": "PH2",
+    "phase_name": "Adjustment",
+    "dominant_emotional_state": "Settling in; routine establishment; some tension",
+    "communication_tone": "Businesslike; some humor; less novelty",
+    "critical_events": "First crew conflicts; workload peaks",
+    "stressors": [
+      {
+        "trigger_id": "T39",
+        "trigger": "Combined sensory + social monotony",
+        "mechanism": "Absence of novel sensory input AND novel social interactions compounds CNS downregulation beyond single monotony",
+        "symptoms": [
+          "Apathy / Loss of motivation",
+          "Boredom / Monotony distress"
+        ],
+        "intervention_id": "I19",
+        "intervention": "Leisure time structuring",
+        "delivery_method": "Mission schedule includes free time blocks",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P10"
+        ]
+      },
+      {
+        "trigger_id": "T42",
+        "trigger": "Acute emergency / unexpected critical event",
+        "mechanism": "Unplanned events disrupt routine; require rapid problem-solving under cognitive load; sympathetic activation",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Irritability / Dysphoria"
+        ],
+        "intervention_id": "I45",
+        "intervention": "Guided meditation / mindfulness sessions for acute stress reduction",
+        "delivery_method": "In-person or asynchronous audio/video; 15-minute structured sessions",
+        "medication_note": "",
+        "sources": [
+          "P11",
+          "P23"
+        ]
+      },
+      {
+        "trigger_id": "T32",
+        "trigger": "High & low workload extremes",
+        "mechanism": "Both overload and underload degrade performance (inverted U)",
+        "symptoms": [
+          "Apathy / Loss of motivation",
+          "Irritability / Dysphoria"
+        ],
+        "intervention_id": "I32",
+        "intervention": "Workload scheduling & chronodeficiency planning",
+        "delivery_method": "Mission scheduling tools; astronaut input on schedule",
+        "medication_note": "",
+        "sources": [
+          "P06"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH2-3",
+    "mission_day": 90,
+    "pct_mission": 18.0,
+    "phase_id": "PH2",
+    "phase_name": "Adjustment",
+    "dominant_emotional_state": "Settling in; routine establishment; some tension",
+    "communication_tone": "Businesslike; some humor; less novelty",
+    "critical_events": "First crew conflicts; workload peaks",
+    "stressors": [
+      {
+        "trigger_id": "T26",
+        "trigger": "Limited sleep facilities",
+        "mechanism": "Noise, light, vibration in sleep area → fragmented sleep",
+        "symptoms": [
+          "Reduced sleep duration",
+          "Poor sleep quality / fragmentation"
+        ],
+        "intervention_id": "I54",
+        "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+        "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+        "medication_note": "",
+        "sources": [
+          "P06",
+          "P22",
+          "P29"
+        ]
+      },
+      {
+        "trigger_id": "T33",
+        "trigger": "Multicultural crew factors (nationality, religion, values)",
+        "mechanism": "Value clashes + communication style differences → conflict",
+        "symptoms": [
+          "Irritability / Dysphoria",
+          "Hostility / Aggression"
+        ],
+        "intervention_id": "I26",
+        "intervention": "Multicultural awareness training",
+        "delivery_method": "Debrief-based case studies; simulations",
+        "medication_note": "",
+        "sources": [
+          "P06"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH2-4",
+    "mission_day": 75,
+    "pct_mission": 15.0,
+    "phase_id": "PH2",
+    "phase_name": "Adjustment",
+    "dominant_emotional_state": "Settling in; routine establishment; some tension",
+    "communication_tone": "Businesslike; some humor; less novelty",
+    "critical_events": "First crew conflicts; workload peaks",
+    "stressors": [
+      {
+        "trigger_id": "T55",
+        "trigger": "Food variety deprivation / packaged food monotony",
+        "mechanism": "Complete reliance on packaged, pre-processed food; no fresh food production system; limited variety leads to food fatigue and appetite reduction",
+        "symptoms": [
+          "Apathy / Loss of motivation",
+          "Boredom / Monotony distress"
+        ],
+        "intervention_id": "I30",
+        "intervention": "Care packages and surprise supply deliveries",
+        "delivery_method": "Scheduled and surprise resupply missions",
+        "medication_note": "",
+        "sources": [
+          "P06",
+          "P49"
+        ]
+      },
+      {
+        "trigger_id": "T58",
+        "trigger": "Biophilic deprivation / absence of nature",
+        "mechanism": "Complete absence of natural stimuli (wind, rain, birdsong, fresh air, soil smell, organic textures) that human sensory systems are adapted to; creates diffuse but chronic psychological deficit",
+        "symptoms": [
+          "Nature deficit distress / biophilic deprivation",
+          "Boredom / Monotony distress"
+        ],
+        "intervention_id": "I73",
+        "intervention": "Biophilic elements: plant-growing experiments and nature media",
+        "delivery_method": "Plants grown on ISS (VEGGIE system); nature soundscapes; Earth-view Cupola access; nature imagery packages",
+        "medication_note": "",
+        "sources": [
+          "P49"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH3-1",
+    "mission_day": 149,
+    "pct_mission": 29.8,
+    "phase_id": "PH3",
+    "phase_name": "Mid-mission Stability",
+    "dominant_emotional_state": "Variable — relative stability or creeping monotony",
+    "communication_tone": "Efficient; less emotionally expressive",
+    "critical_events": "Halfway milestone; mission-critical tasks",
+    "stressors": [
+      {
+        "trigger_id": "T32",
+        "trigger": "High & low workload extremes",
+        "mechanism": "Both overload and underload degrade performance (inverted U)",
+        "symptoms": [
+          "Apathy / Loss of motivation",
+          "Irritability / Dysphoria"
+        ],
+        "intervention_id": "I32",
+        "intervention": "Workload scheduling & chronodeficiency planning",
+        "delivery_method": "Mission scheduling tools; astronaut input on schedule",
+        "medication_note": "",
+        "sources": [
+          "P06"
+        ]
+      },
+      {
+        "trigger_id": "T26",
+        "trigger": "Limited sleep facilities",
+        "mechanism": "Noise, light, vibration in sleep area → fragmented sleep",
+        "symptoms": [
+          "Reduced sleep duration",
+          "Poor sleep quality / fragmentation"
+        ],
+        "intervention_id": "I54",
+        "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+        "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+        "medication_note": "",
+        "sources": [
+          "P06",
+          "P22",
+          "P29"
+        ]
+      },
+      {
+        "trigger_id": "T14",
+        "trigger": "High workload / overload",
+        "mechanism": "Cognitive overload → errors; burnout",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Concentration deficits"
+        ],
+        "intervention_id": "I32",
+        "intervention": "Workload scheduling & chronodeficiency planning",
+        "delivery_method": "Mission scheduling tools; astronaut input on schedule",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P05",
+          "P06"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH3-2",
+    "mission_day": 141,
+    "pct_mission": 28.2,
+    "phase_id": "PH3",
+    "phase_name": "Mid-mission Stability",
+    "dominant_emotional_state": "Variable — relative stability or creeping monotony",
+    "communication_tone": "Efficient; less emotionally expressive",
+    "critical_events": "Halfway milestone; mission-critical tasks",
+    "stressors": [
+      {
+        "trigger_id": "T26",
+        "trigger": "Limited sleep facilities",
+        "mechanism": "Noise, light, vibration in sleep area → fragmented sleep",
+        "symptoms": [
+          "Reduced sleep duration",
+          "Poor sleep quality / fragmentation"
+        ],
+        "intervention_id": "I54",
+        "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+        "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+        "medication_note": "",
+        "sources": [
+          "P06",
+          "P22",
+          "P29"
+        ]
+      },
+      {
+        "trigger_id": "T03",
+        "trigger": "Noise from life-support equipment",
+        "mechanism": "Continuous noise disrupts sleep architecture",
+        "symptoms": [
+          "Reduced sleep duration",
+          "Poor sleep quality / fragmentation"
+        ],
+        "intervention_id": "I54",
+        "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+        "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+        "medication_note": "",
+        "sources": [
+          "P02",
+          "P22",
+          "P29"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH3-3",
+    "mission_day": 238,
+    "pct_mission": 47.6,
+    "phase_id": "PH3",
+    "phase_name": "Mid-mission Stability",
+    "dominant_emotional_state": "Variable — relative stability or creeping monotony",
+    "communication_tone": "Efficient; less emotionally expressive",
+    "critical_events": "Halfway milestone; mission-critical tasks",
+    "stressors": [
+      {
+        "trigger_id": "T03",
+        "trigger": "Noise from life-support equipment",
+        "mechanism": "Continuous noise disrupts sleep architecture",
+        "symptoms": [
+          "Reduced sleep duration",
+          "Poor sleep quality / fragmentation"
+        ],
+        "intervention_id": "I54",
+        "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+        "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+        "medication_note": "",
+        "sources": [
+          "P02",
+          "P22",
+          "P29"
+        ]
+      },
+      {
+        "trigger_id": "T27",
+        "trigger": "Chronic vibration and noise exposure",
+        "mechanism": "CNS arousal; sleep disruption; stress potentiation",
+        "symptoms": [
+          "Irritability / Dysphoria",
+          "Reduced sleep duration"
+        ],
+        "intervention_id": "I54",
+        "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+        "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+        "medication_note": "",
+        "sources": [
+          "P06",
+          "P22",
+          "P29"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH3-4",
+    "mission_day": 233,
+    "pct_mission": 46.6,
+    "phase_id": "PH3",
+    "phase_name": "Mid-mission Stability",
+    "dominant_emotional_state": "Variable — relative stability or creeping monotony",
+    "communication_tone": "Efficient; less emotionally expressive",
+    "critical_events": "Halfway milestone; mission-critical tasks",
+    "stressors": [
+      {
+        "trigger_id": "T47",
+        "trigger": "Insufficient serotonergic/dopaminergic stimulation (sensory-social monotony)",
+        "mechanism": "Monotonous, low-novelty environment fails to activate mesolimbic reward circuits; cortisol from stress further depletes serotonin via accelerated catabolism",
+        "symptoms": [
+          "Apathy / Loss of motivation",
+          "Dopamine and serotonin depletion (ICE-induced)"
+        ],
+        "intervention_id": "I19",
+        "intervention": "Leisure time structuring",
+        "delivery_method": "Mission schedule includes free time blocks",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P43"
+        ]
+      },
+      {
+        "trigger_id": "T14",
+        "trigger": "High workload / overload",
+        "mechanism": "Cognitive overload → errors; burnout",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Concentration deficits"
+        ],
+        "intervention_id": "I32",
+        "intervention": "Workload scheduling & chronodeficiency planning",
+        "delivery_method": "Mission scheduling tools; astronaut input on schedule",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P05",
+          "P06"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH4-1",
+    "mission_day": 303,
+    "pct_mission": 60.6,
+    "phase_id": "PH4",
+    "phase_name": "Third Quarter (Q3)",
+    "dominant_emotional_state": "Peak psychological stress; depression risk; hostility",
+    "communication_tone": "Short, terse, guarded; complaints increase",
+    "critical_events": "Crew conflict peak; MCC hostility; possible mutiny",
+    "stressors": [
+      {
+        "trigger_id": "T44",
+        "trigger": "Earth-out-of-view (no visible Earth in deep space transit)",
+        "mechanism": "Loss of visual Earth contact removes emotional anchor; increases perceived danger distance; reduces salutogenic overview effect",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Apathy / Loss of motivation"
+        ],
+        "intervention_id": "I69",
+        "intervention": "VR Earthscapes / self-transcendent emotion induction",
+        "delivery_method": "Immersive VR simulations of Earth-views (Earthscapes), natural scenes, and urban scenery; SIRIUS-21 analog: Earthscapes facilitate self-transcendent emotions during prolonged isolation; dynamic urban scenery valued after long isolation periods (Anderson et al., Mars analog studies); also: multisensory VR stimulation (Carulli 2019)",
+        "medication_note": "",
+        "sources": [
+          "P25",
+          "P27"
+        ]
+      },
+      {
+        "trigger_id": "T60",
+        "trigger": "Complex stowage and cargo transfer operations",
+        "mechanism": "Dozens of pages of procedures for loading/unloading; center-of-mass calculations for disposal spacecraft; inadequate stowage volume and tracking; crew time consumed; frustration and cognitive load",
+        "symptoms": [
+          "Irritability / Dysphoria",
+          "Concentration deficits"
+        ],
+        "intervention_id": "I32",
+        "intervention": "Workload scheduling & chronodeficiency planning",
+        "delivery_method": "Mission scheduling tools; astronaut input on schedule",
+        "medication_note": "",
+        "sources": [
+          "P06",
+          "P49"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH4-2",
+    "mission_day": 328,
+    "pct_mission": 65.6,
+    "phase_id": "PH4",
+    "phase_name": "Third Quarter (Q3)",
+    "dominant_emotional_state": "Peak psychological stress; depression risk; hostility",
+    "communication_tone": "Short, terse, guarded; complaints increase",
+    "critical_events": "Crew conflict peak; MCC hostility; possible mutiny",
+    "stressors": [
+      {
+        "trigger_id": "T20",
+        "trigger": "Separation from family",
+        "mechanism": "Loss of attachment figures; family stress feedback",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Depressive symptoms"
+        ],
+        "intervention_id": "I08",
+        "intervention": "Family video conferences",
+        "delivery_method": "Scheduled private video calls",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P02",
+          "P04"
+        ]
+      },
+      {
+        "trigger_id": "T30",
+        "trigger": "Host-guest phenomenon (crew changeovers)",
+        "mechanism": "New crew disrupts established group norms & dynamics",
+        "symptoms": [
+          "Irritability / Dysphoria",
+          "Visual disturbances (phosphenes)"
+        ],
+        "intervention_id": "I14",
+        "intervention": "Bull sessions / unguided crew debriefs",
+        "delivery_method": "Self-facilitated group discussion",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P06"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH4-3",
+    "mission_day": 339,
+    "pct_mission": 67.8,
+    "phase_id": "PH4",
+    "phase_name": "Third Quarter (Q3)",
+    "dominant_emotional_state": "Peak psychological stress; depression risk; hostility",
+    "communication_tone": "Short, terse, guarded; complaints increase",
+    "critical_events": "Crew conflict peak; MCC hostility; possible mutiny",
+    "stressors": [
+      {
+        "trigger_id": "T17",
+        "trigger": "Cultural & language differences",
+        "mechanism": "Miscommunication; value conflicts; subgrouping",
+        "symptoms": [
+          "Irritability / Dysphoria",
+          "Hostility / Aggression"
+        ],
+        "intervention_id": "I26",
+        "intervention": "Multicultural awareness training",
+        "delivery_method": "Debrief-based case studies; simulations",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P05",
+          "P06"
+        ]
+      },
+      {
+        "trigger_id": "T13",
+        "trigger": "Mission phase – Q3 phenomenon",
+        "mechanism": "Psychological energy depletion after halfway point",
+        "symptoms": [
+          "Apathy / Loss of motivation",
+          "Irritability / Dysphoria"
+        ],
+        "intervention_id": "I57",
+        "intervention": "Proactive intervention at the 4–6 month critical window (before deprivation-disruption transition)",
+        "delivery_method": "Scheduled milestone event + psychological conference + social reinforcement; coach/mission-support role",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P04",
+          "P43"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH4-4",
+    "mission_day": 364,
+    "pct_mission": 72.8,
+    "phase_id": "PH4",
+    "phase_name": "Third Quarter (Q3)",
+    "dominant_emotional_state": "Peak psychological stress; depression risk; hostility",
+    "communication_tone": "Short, terse, guarded; complaints increase",
+    "critical_events": "Crew conflict peak; MCC hostility; possible mutiny",
+    "stressors": [
+      {
+        "trigger_id": "T20",
+        "trigger": "Separation from family",
+        "mechanism": "Loss of attachment figures; family stress feedback",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Depressive symptoms"
+        ],
+        "intervention_id": "I08",
+        "intervention": "Family video conferences",
+        "delivery_method": "Scheduled private video calls",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P02",
+          "P04"
+        ]
+      },
+      {
+        "trigger_id": "T32",
+        "trigger": "High & low workload extremes",
+        "mechanism": "Both overload and underload degrade performance (inverted U)",
+        "symptoms": [
+          "Apathy / Loss of motivation",
+          "Irritability / Dysphoria"
+        ],
+        "intervention_id": "I32",
+        "intervention": "Workload scheduling & chronodeficiency planning",
+        "delivery_method": "Mission scheduling tools; astronaut input on schedule",
+        "medication_note": "",
+        "sources": [
+          "P06"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH5-1",
+    "mission_day": 415,
+    "pct_mission": 83.0,
+    "phase_id": "PH5",
+    "phase_name": "Terminal Phase",
+    "dominant_emotional_state": "Anticipation of return; mixed relief and anxiety",
+    "communication_tone": "More open; retrospective; future-oriented",
+    "critical_events": "Final critical mission tasks; departure prep",
+    "stressors": [
+      {
+        "trigger_id": "T11",
+        "trigger": "Communication delay",
+        "mechanism": "Loss of real-time social support; mission autonomy increases",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Irritability / Dysphoria"
+        ],
+        "intervention_id": "I21",
+        "intervention": "CAPCOM buddy system",
+        "delivery_method": "Former astronaut as dedicated communicator",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P02",
+          "P05"
+        ]
+      },
+      {
+        "trigger_id": "T41",
+        "trigger": "Combined isolation-confinement synergy (IC×E amplification)",
+        "mechanism": "Isolation and confinement mutually reinforce each other; extremeness amplifies individual vulnerabilities",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Irritability / Dysphoria"
+        ],
+        "intervention_id": "I45",
+        "intervention": "Guided meditation / mindfulness sessions for acute stress reduction",
+        "delivery_method": "In-person or asynchronous audio/video; 15-minute structured sessions",
+        "medication_note": "",
+        "sources": [
+          "P11",
+          "P22"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH5-2",
+    "mission_day": 400,
+    "pct_mission": 80.0,
+    "phase_id": "PH5",
+    "phase_name": "Terminal Phase",
+    "dominant_emotional_state": "Anticipation of return; mixed relief and anxiety",
+    "communication_tone": "More open; retrospective; future-oriented",
+    "critical_events": "Final critical mission tasks; departure prep",
+    "stressors": [
+      {
+        "trigger_id": "T59",
+        "trigger": "Resupply dependency / supply chain failure risk",
+        "mechanism": "Astronaut awareness that all life-support consumables (air, water, food) depend on Earth resupply; cargo failures have occurred (Progress M-27M 2015, CRS-7 2015); creates background existential anxiety",
+        "symptoms": [
+          "Resupply anxiety / consumables scarcity fear",
+          "Anxiety / Tension"
+        ],
+        "intervention_id": "I07",
+        "intervention": "Weekly private conference with psychologist",
+        "delivery_method": "Real-time video; audio link",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P04",
+          "P49"
+        ]
+      },
+      {
+        "trigger_id": "T23",
+        "trigger": "Poor coping repertoire",
+        "mechanism": "Reactive-only coping → overwhelm",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Depressive symptoms"
+        ],
+        "intervention_id": "I04",
+        "intervention": "Proactive coping strategy training",
+        "delivery_method": "SIS-MAP stress coping module",
+        "medication_note": "",
+        "sources": [
+          "P04",
+          "P05"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH5-3",
+    "mission_day": 465,
+    "pct_mission": 93.0,
+    "phase_id": "PH5",
+    "phase_name": "Terminal Phase",
+    "dominant_emotional_state": "Anticipation of return; mixed relief and anxiety",
+    "communication_tone": "More open; retrospective; future-oriented",
+    "critical_events": "Final critical mission tasks; departure prep",
+    "stressors": [
+      {
+        "trigger_id": "T23",
+        "trigger": "Poor coping repertoire",
+        "mechanism": "Reactive-only coping → overwhelm",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Depressive symptoms"
+        ],
+        "intervention_id": "I04",
+        "intervention": "Proactive coping strategy training",
+        "delivery_method": "SIS-MAP stress coping module",
+        "medication_note": "",
+        "sources": [
+          "P04",
+          "P05"
+        ]
+      },
+      {
+        "trigger_id": "T20",
+        "trigger": "Separation from family",
+        "mechanism": "Loss of attachment figures; family stress feedback",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Depressive symptoms"
+        ],
+        "intervention_id": "I08",
+        "intervention": "Family video conferences",
+        "delivery_method": "Scheduled private video calls",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P02",
+          "P04"
+        ]
+      }
+    ]
+  },
+  {
+    "scenario_id": "PH5-4",
+    "mission_day": 457,
+    "pct_mission": 91.4,
+    "phase_id": "PH5",
+    "phase_name": "Terminal Phase",
+    "dominant_emotional_state": "Anticipation of return; mixed relief and anxiety",
+    "communication_tone": "More open; retrospective; future-oriented",
+    "critical_events": "Final critical mission tasks; departure prep",
+    "stressors": [
+      {
+        "trigger_id": "T59",
+        "trigger": "Resupply dependency / supply chain failure risk",
+        "mechanism": "Astronaut awareness that all life-support consumables (air, water, food) depend on Earth resupply; cargo failures have occurred (Progress M-27M 2015, CRS-7 2015); creates background existential anxiety",
+        "symptoms": [
+          "Resupply anxiety / consumables scarcity fear",
+          "Anxiety / Tension"
+        ],
+        "intervention_id": "I07",
+        "intervention": "Weekly private conference with psychologist",
+        "delivery_method": "Real-time video; audio link",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P04",
+          "P49"
+        ]
+      },
+      {
+        "trigger_id": "T11",
+        "trigger": "Communication delay",
+        "mechanism": "Loss of real-time social support; mission autonomy increases",
+        "symptoms": [
+          "Anxiety / Tension",
+          "Irritability / Dysphoria"
+        ],
+        "intervention_id": "I21",
+        "intervention": "CAPCOM buddy system",
+        "delivery_method": "Former astronaut as dedicated communicator",
+        "medication_note": "",
+        "sources": [
+          "P01",
+          "P02",
+          "P05"
+        ]
+      }
+    ]
+  }
+]
