@@ -18,14 +18,20 @@
         "category": "Sleep"
       }
     ],
-    "intervention_id": "I06",
-    "intervention": "Mission-specific simulation (VR / full-scale)",
-    "intervention_category": "Training",
-    "delivery_method": "Immersive simulation environments",
+    "intervention_id": "I18",
+    "intervention": "Exercise regimen",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mandatory 2h/day exercise protocol",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I06 Mission-specific simulation (VR / full-scale)",
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)"
+    ],
     "sources": [
       "P01",
       "P02",
+      "P03",
       "P05"
     ]
   },
@@ -53,6 +59,11 @@
     "intervention_category": "Monitoring / Cognitive",
     "delivery_method": "Space Flight Cognitive Assessment Tool for Windows; monthly administration; compared to individual pre-mission baseline; sensitive to severe cognitive changes (injury, toxin exposure)",
     "evidence_strength": "Moderate (validated tool; not sensitive to daily fatigue fluctuations)",
+    "alternative_interventions": [
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)",
+      "I50 Neurological biomarker monitoring (NfL, GFAP blood sampling)",
+      "I09 Personalized multimedia content"
+    ],
     "sources": [
       "P02",
       "P50"
@@ -77,13 +88,19 @@
         "category": "Sleep"
       }
     ],
-    "intervention_id": "I52",
-    "intervention": "Sleep deprivation tolerance training + PER3 genotype screening",
-    "intervention_category": "Selection",
-    "delivery_method": "PVT-based sleep deprivation battery; genetic PER3 variant testing (5/5 vs 4/4)",
-    "evidence_strength": "Moderate (PER3 genotype associated with sleep loss vulnerability; training effects documented)",
+    "intervention_id": "I54",
+    "intervention": "Sleep CBT (CBT-I) adapted for spaceflight delivery",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Psychologist-delivered via private conference; sleep hygiene + stimulus control + relaxation",
+    "evidence_strength": "Moderate-High (CBT-I gold standard on Earth; spaceflight adaptation in development)",
+    "alternative_interventions": [
+      "I52 Sleep deprivation tolerance training + PER3 genotype screening",
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)"
+    ],
     "sources": [
       "P02",
+      "P22",
       "P29"
     ]
   },
@@ -111,6 +128,11 @@
     "intervention_category": "Behavioral",
     "delivery_method": "Blue-light adjustable LED systems",
     "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I48 Blue/green LED circadian lighting system (ISS SSLA: 3 modes)",
+      "I51 Circadian-based interventions for neurodegenerative prevention (light, exercise, melatonin)",
+      "I54 Sleep CBT (CBT-I) adapted for spaceflight delivery"
+    ],
     "sources": [
       "P02",
       "P03"
@@ -140,6 +162,11 @@
     "intervention_category": "Social",
     "delivery_method": "Self-facilitated group discussion",
     "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
     "sources": [
       "P01",
       "P02",
@@ -170,6 +197,11 @@
     "intervention_category": "Training",
     "delivery_method": "Immersive simulation environments",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I47 ESA CAVES underground field training (12-day immersive analog)",
+      "I09 Personalized multimedia content",
+      "I14 Bull sessions / unguided crew debriefs"
+    ],
     "sources": [
       "P01",
       "P02",
@@ -196,16 +228,21 @@
         "category": "Mood & Affect"
       }
     ],
-    "intervention_id": "I06",
-    "intervention": "Mission-specific simulation (VR / full-scale)",
-    "intervention_category": "Training",
-    "delivery_method": "Immersive simulation environments",
-    "evidence_strength": "High",
+    "intervention_id": "I41",
+    "intervention": "ANSIBLE (social interaction support toolset for human-human and human-AI interaction)",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Communication support platform: shared experiences; cultural rituals; memory sharing; human-virtual agent interaction",
+    "evidence_strength": "Moderate (significant user variation; individual preferences dominant)",
+    "alternative_interventions": [
+      "I06 Mission-specific simulation (VR / full-scale)",
+      "I07 Weekly private conference with psychologist",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly"
+    ],
     "sources": [
       "P01",
       "P02",
       "P04",
-      "P05"
+      "P10"
     ]
   },
   {
@@ -232,6 +269,11 @@
     "intervention_category": "Behavioral",
     "delivery_method": "Self-administered; 20\u201330 min sessions; demonstrated feasibility in Shenzhou-10/11",
     "evidence_strength": "Moderate (EEG shows reduced low-frequency activity; antagonizes sleep deprivation effects)",
+    "alternative_interventions": [
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation",
+      "I19 Leisure time structuring",
+      "I30 Care packages and surprise supply deliveries"
+    ],
     "sources": [
       "P01",
       "P04",
@@ -262,6 +304,11 @@
     "intervention_category": "Social",
     "delivery_method": "Self-facilitated group discussion",
     "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
     "sources": [
       "P01",
       "P02",
@@ -287,15 +334,19 @@
         "category": "Sleep"
       }
     ],
-    "intervention_id": "I07",
-    "intervention": "Weekly private conference with psychologist",
-    "intervention_category": "Psychological Support",
-    "delivery_method": "Real-time video; audio link",
-    "evidence_strength": "High",
+    "intervention_id": "I20",
+    "intervention": "Light therapy / circadian management",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Blue-light adjustable LED systems",
+    "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I53 Tai Chi / mind-body movement practice (microgravity-adapted)",
+      "I48 Blue/green LED circadian lighting system (ISS SSLA: 3 modes)",
+      "I51 Circadian-based interventions for neurodegenerative prevention (light, exercise, melatonin)"
+    ],
     "sources": [
-      "P01",
-      "P03",
-      "P04"
+      "P02",
+      "P03"
     ]
   },
   {
@@ -322,6 +373,11 @@
     "intervention_category": "Social",
     "delivery_method": "Former astronaut as dedicated communicator",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I44 Astronaut-trained in-crew psychologist (in-person, no latency)",
+      "I67 VR-delivered asynchronous CBT (cognitive-behavioural formulation)",
+      "I41 ANSIBLE (social interaction support toolset for human-human and human-AI interaction)"
+    ],
     "sources": [
       "P01",
       "P02",
@@ -339,6 +395,9 @@
     "intervention_category": "Behavioral",
     "delivery_method": "Mission scheduling tool; personalized sleep timing autonomy; monitored short naps",
     "evidence_strength": "Moderate-High (NASA scheduling dashboard development; Chinese astronaut feedback)",
+    "alternative_interventions": [
+      "I52 Sleep deprivation tolerance training + PER3 genotype screening"
+    ],
     "sources": [
       "P01",
       "P02",
@@ -369,6 +428,11 @@
     "intervention_category": "Psychological Support",
     "delivery_method": "Scheduled milestone event + psychological conference + social reinforcement; coach/mission-support role",
     "evidence_strength": "High (HI-SEAS data identifies 4-6 months as most critical window; confirmed across 3 missions)",
+    "alternative_interventions": [
+      "I14 Bull sessions / unguided crew debriefs",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I07 Weekly private conference with psychologist"
+    ],
     "sources": [
       "P01",
       "P04",
@@ -399,6 +463,11 @@
     "intervention_category": "Performance",
     "delivery_method": "Mission scheduling tools; astronaut input on schedule",
     "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I07 Weekly private conference with psychologist",
+      "I21 CAPCOM buddy system",
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)"
+    ],
     "sources": [
       "P01",
       "P05",
@@ -429,6 +498,11 @@
     "intervention_category": "Performance",
     "delivery_method": "Mission scheduling tools; astronaut input on schedule",
     "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I19 Leisure time structuring",
+      "I09 Personalized multimedia content",
+      "I30 Care packages and surprise supply deliveries"
+    ],
     "sources": [
       "P01",
       "P02",
@@ -454,11 +528,16 @@
         "category": "Interpersonal"
       }
     ],
-    "intervention_id": "I02",
-    "intervention": "Psychosocial education training (PET)",
-    "intervention_category": "Training",
-    "delivery_method": "Group workshops; role-play",
-    "evidence_strength": "High",
+    "intervention_id": "I14",
+    "intervention": "Bull sessions / unguided crew debriefs",
+    "intervention_category": "Social",
+    "delivery_method": "Self-facilitated group discussion",
+    "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I58 Flexible idiosyncratic policies (personalized code of conduct allowing individual schedule variation)",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I02 Psychosocial education training (PET)"
+    ],
     "sources": [
       "P01",
       "P02",
@@ -489,6 +568,11 @@
     "intervention_category": "Training",
     "delivery_method": "Group workshops; role-play",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I05 Social identity / intercultural training (ASPIRe)",
+      "I26 Multicultural awareness training",
+      "I46 ESA Human Behaviour and Performance (HBP) competency training"
+    ],
     "sources": [
       "P01",
       "P05"
@@ -512,6 +596,10 @@
     "intervention_category": "Social",
     "delivery_method": "MCC training to accept displaced anger",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I14 Bull sessions / unguided crew debriefs",
+      "I10 Virtual Reality environments"
+    ],
     "sources": [
       "P01",
       "P04"
@@ -541,6 +629,11 @@
     "intervention_category": "Training",
     "delivery_method": "Scenario-based leadership exercises",
     "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I46 ESA Human Behaviour and Performance (HBP) competency training",
+      "I14 Bull sessions / unguided crew debriefs",
+      "I22 Art therapy / expressive activities"
+    ],
     "sources": [
       "P01",
       "P06"
@@ -565,15 +658,20 @@
         "category": "Mood & Affect"
       }
     ],
-    "intervention_id": "I33",
-    "intervention": "Family care support on ground",
-    "intervention_category": "Support",
-    "delivery_method": "NASA/agency family support programs; family liaison officers",
-    "evidence_strength": "High",
+    "intervention_id": "I77",
+    "intervention": "Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "15\u201320 min real-time video conference every 2 weeks; covers sleep, fatigue, crew relationships, mood, cognition, family, habitability",
+    "evidence_strength": "High (ISS standard since Shuttle-Mir; strong behavioral health evidence)",
+    "alternative_interventions": [
+      "I33 Family care support on ground",
+      "I07 Weekly private conference with psychologist",
+      "I17 Anxiolytics / Antidepressants"
+    ],
     "sources": [
       "P01",
       "P02",
-      "P06"
+      "P50"
     ]
   },
   {
@@ -600,6 +698,11 @@
     "intervention_category": "Selection",
     "delivery_method": "Psychometric tests (NEO-PI, Big Five, etc.)",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I03 Emotional competencies training (EC module)",
+      "I25 Select-in methodology (personality fit)",
+      "I43 Emotion regulation training (frontal asymmetry\u2013based; EI competency)"
+    ],
     "sources": [
       "P01",
       "P02",
@@ -625,14 +728,18 @@
         "category": "Interpersonal"
       }
     ],
-    "intervention_id": "I71",
-    "intervention": "VR pre-flight motion sickness / spatial disorientation training",
-    "intervention_category": "Training",
-    "delivery_method": "VR simulation to induce and reduce symptoms of space motion sickness and spatial disorientation pre-flight; habituation training (Stroud et al. 2005); also used for lunar surface EVA training (NASA 2020)",
-    "evidence_strength": "High (established; used operationally by NASA/ESA)",
+    "intervention_id": "I09",
+    "intervention": "Personalized multimedia content",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "Curated books, music, films, news",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I19 Leisure time structuring",
+      "I71 VR pre-flight motion sickness / spatial disorientation training",
+      "I58 Flexible idiosyncratic policies (personalized code of conduct allowing individual schedule variation)"
+    ],
     "sources": [
-      "P04",
-      "P25"
+      "P04"
     ]
   },
   {
@@ -659,6 +766,11 @@
     "intervention_category": "Selection",
     "delivery_method": "Psychometric tests (NEO-PI, Big Five, etc.)",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I02 Psychosocial education training (PET)",
+      "I04 Proactive coping strategy training",
+      "I03 Emotional competencies training (EC module)"
+    ],
     "sources": [
       "P01",
       "P02",
@@ -690,6 +802,11 @@
     "intervention_category": "Psychological Support",
     "delivery_method": "Curated books, music, films, news",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I10 Virtual Reality environments",
+      "I19 Leisure time structuring",
+      "I30 Care packages and surprise supply deliveries"
+    ],
     "sources": [
       "P02",
       "P04"
@@ -719,6 +836,11 @@
     "intervention_category": "Habitability",
     "delivery_method": "Architectural + engineering design standards",
     "evidence_strength": "High (habitability literature)",
+    "alternative_interventions": [
+      "I09 Personalized multimedia content",
+      "I19 Leisure time structuring",
+      "I14 Bull sessions / unguided crew debriefs"
+    ],
     "sources": [
       "P06"
     ]
@@ -747,6 +869,11 @@
     "intervention_category": "Habitability",
     "delivery_method": "Architectural + engineering design standards",
     "evidence_strength": "High (habitability literature)",
+    "alternative_interventions": [
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)",
+      "I48 Blue/green LED circadian lighting system (ISS SSLA: 3 modes)"
+    ],
     "sources": [
       "P06"
     ]
@@ -775,6 +902,11 @@
     "intervention_category": "Habitability",
     "delivery_method": "Architectural + engineering design standards",
     "evidence_strength": "High (habitability literature)",
+    "alternative_interventions": [
+      "I12 Actigraphy / Oura ring",
+      "I18 Exercise regimen",
+      "I14 Bull sessions / unguided crew debriefs"
+    ],
     "sources": [
       "P06"
     ]
@@ -798,11 +930,16 @@
         "category": "Sleep"
       }
     ],
-    "intervention_id": "I28",
-    "intervention": "Habitat design countermeasures (windows, acoustics, privacy)",
+    "intervention_id": "I29",
+    "intervention": "Optimized lighting systems (circadian lighting)",
     "intervention_category": "Habitability",
-    "delivery_method": "Architectural + engineering design standards",
-    "evidence_strength": "High (habitability literature)",
+    "delivery_method": "Programmable LED systems mimicking Earth day-night cycle",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I28 Habitat design countermeasures (windows, acoustics, privacy)",
+      "I20 Light therapy / circadian management",
+      "I53 Tai Chi / mind-body movement practice (microgravity-adapted)"
+    ],
     "sources": [
       "P06"
     ]
@@ -831,6 +968,11 @@
     "intervention_category": "Habitability",
     "delivery_method": "Architectural + engineering design standards",
     "evidence_strength": "High (habitability literature)",
+    "alternative_interventions": [
+      "I09 Personalized multimedia content",
+      "I10 Virtual Reality environments",
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)"
+    ],
     "sources": [
       "P06"
     ]
@@ -859,6 +1001,11 @@
     "intervention_category": "Social",
     "delivery_method": "Self-facilitated group discussion",
     "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
     "sources": [
       "P01",
       "P06"
@@ -888,6 +1035,11 @@
     "intervention_category": "Performance",
     "delivery_method": "Evidence-based cockpit/module design; clear displays; redundant alarms",
     "evidence_strength": "High (70% aviation accidents are human factors)",
+    "alternative_interventions": [
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)",
+      "I39 Hormone / neurotrophic support (alendronate, testosterone)",
+      "I42 Optimized exercise protocol (interval aerobic > continuous low-intensity for neurocognition)"
+    ],
     "sources": [
       "P06"
     ]
@@ -911,13 +1063,19 @@
         "category": "Mood & Affect"
       }
     ],
-    "intervention_id": "I32",
-    "intervention": "Workload scheduling & chronodeficiency planning",
-    "intervention_category": "Performance",
-    "delivery_method": "Mission scheduling tools; astronaut input on schedule",
-    "evidence_strength": "Moderate-High",
+    "intervention_id": "I42",
+    "intervention": "Optimized exercise protocol (interval aerobic > continuous low-intensity for neurocognition)",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Interval aerobic training (aerobic-anaerobic zone); 2h/day mandatory but protocol-adaptive",
+    "evidence_strength": "High (running > bicycling for prefrontal cortex; interval > continuous for cognitive outcomes)",
+    "alternative_interventions": [
+      "I32 Workload scheduling & chronodeficiency planning",
+      "I70 VR exergaming (exercise + VR combined)",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly"
+    ],
     "sources": [
-      "P06"
+      "P06",
+      "P10"
     ]
   },
   {
@@ -944,6 +1102,11 @@
     "intervention_category": "Training",
     "delivery_method": "Debrief-based case studies; simulations",
     "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I14 Bull sessions / unguided crew debriefs",
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction"
+    ],
     "sources": [
       "P06"
     ]
@@ -967,14 +1130,18 @@
         "category": "Neurobiological"
       }
     ],
-    "intervention_id": "I38",
-    "intervention": "Neuroplasticity monitoring (EEG + voice + actigraphy)",
-    "intervention_category": "Monitoring",
-    "delivery_method": "On-orbit EEG system (portable); voice frequency analysis; frontal asymmetry tracking",
-    "evidence_strength": "Moderate (EEG spatial resolution limited; validated in HDBR and ISS analog contexts)",
+    "intervention_id": "I39",
+    "intervention": "Hormone / neurotrophic support (alendronate, testosterone)",
+    "intervention_category": "Pharmacological",
+    "delivery_method": "Medical prescription via flight surgeon; self-administered per protocol",
+    "evidence_strength": "Moderate (HDBR study: improved cognitive activity + emotional regulation)",
+    "alternative_interventions": [
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)",
+      "I38 Neuroplasticity monitoring (EEG + voice + actigraphy)",
+      "I78 WinSCAT neurocognitive monthly assessment"
+    ],
     "sources": [
-      "P07",
-      "P09"
+      "P07"
     ]
   },
   {
@@ -996,14 +1163,20 @@
         "category": "Mood & Affect"
       }
     ],
-    "intervention_id": "I38",
-    "intervention": "Neuroplasticity monitoring (EEG + voice + actigraphy)",
-    "intervention_category": "Monitoring",
-    "delivery_method": "On-orbit EEG system (portable); voice frequency analysis; frontal asymmetry tracking",
-    "evidence_strength": "Moderate (EEG spatial resolution limited; validated in HDBR and ISS analog contexts)",
+    "intervention_id": "I20",
+    "intervention": "Light therapy / circadian management",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Blue-light adjustable LED systems",
+    "evidence_strength": "Moderate-High",
+    "alternative_interventions": [
+      "I53 Tai Chi / mind-body movement practice (microgravity-adapted)",
+      "I07 Weekly private conference with psychologist",
+      "I08 Family video conferences"
+    ],
     "sources": [
-      "P07",
-      "P09"
+      "P02",
+      "P03",
+      "P07"
     ]
   },
   {
@@ -1030,6 +1203,11 @@
     "intervention_category": "Behavioral",
     "delivery_method": "VR headset; 360\u00b0 nature scenes; natural soundscapes",
     "evidence_strength": "High (stress/anxiety reduction confirmed; physiological correlates)",
+    "alternative_interventions": [
+      "I37 Digital nature images and natural audio (passive)",
+      "I36 Indoor plants / spacecraft greenhouse gardening",
+      "I69 VR Earthscapes / self-transcendent emotion induction"
+    ],
     "sources": [
       "P10",
       "P18"
@@ -1059,6 +1237,11 @@
     "intervention_category": "Psychological Support",
     "delivery_method": "Real-time video; audio link",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I17 Anxiolytics / Antidepressants",
+      "I44 Astronaut-trained in-crew psychologist (in-person, no latency)",
+      "I59 Probiotic / psychobiotic supplementation"
+    ],
     "sources": [
       "P01",
       "P04",
@@ -1085,14 +1268,19 @@
         "category": "Sleep"
       }
     ],
-    "intervention_id": "I71",
-    "intervention": "VR pre-flight motion sickness / spatial disorientation training",
-    "intervention_category": "Training",
-    "delivery_method": "VR simulation to induce and reduce symptoms of space motion sickness and spatial disorientation pre-flight; habituation training (Stroud et al. 2005); also used for lunar surface EVA training (NASA 2020)",
-    "evidence_strength": "High (established; used operationally by NASA/ESA)",
+    "intervention_id": "I38",
+    "intervention": "Neuroplasticity monitoring (EEG + voice + actigraphy)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "On-orbit EEG system (portable); voice frequency analysis; frontal asymmetry tracking",
+    "evidence_strength": "Moderate (EEG spatial resolution limited; validated in HDBR and ISS analog contexts)",
+    "alternative_interventions": [
+      "I43 Emotion regulation training (frontal asymmetry\u2013based; EI competency)",
+      "I12 Actigraphy / Oura ring",
+      "I18 Exercise regimen"
+    ],
     "sources": [
-      "P09",
-      "P25"
+      "P07",
+      "P09"
     ]
   },
   {
@@ -1114,14 +1302,18 @@
         "category": "Interpersonal"
       }
     ],
-    "intervention_id": "I07",
-    "intervention": "Weekly private conference with psychologist",
-    "intervention_category": "Psychological Support",
-    "delivery_method": "Real-time video; audio link",
+    "intervention_id": "I19",
+    "intervention": "Leisure time structuring",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission schedule includes free time blocks",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I30 Care packages and surprise supply deliveries",
+      "I34 Biophilic VR nature environments (immersive)",
+      "I37 Digital nature images and natural audio (passive)"
+    ],
     "sources": [
       "P01",
-      "P04",
       "P10"
     ]
   },
@@ -1144,11 +1336,16 @@
         "category": "Cognitive"
       }
     ],
-    "intervention_id": "I14",
-    "intervention": "Bull sessions / unguided crew debriefs",
-    "intervention_category": "Social",
-    "delivery_method": "Self-facilitated group discussion",
-    "evidence_strength": "Moderate",
+    "intervention_id": "I13",
+    "intervention": "Cognitive self-assessment (WinSCAT, MRAB)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "Computerized tests on personal device",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I14 Bull sessions / unguided crew debriefs",
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction"
+    ],
     "sources": [
       "P01",
       "P22"
@@ -1173,14 +1370,18 @@
         "category": "Mood & Affect"
       }
     ],
-    "intervention_id": "I07",
-    "intervention": "Weekly private conference with psychologist",
+    "intervention_id": "I45",
+    "intervention": "Guided meditation / mindfulness sessions for acute stress reduction",
     "intervention_category": "Psychological Support",
-    "delivery_method": "Real-time video; audio link",
-    "evidence_strength": "High",
+    "delivery_method": "In-person or asynchronous audio/video; 15-minute structured sessions",
+    "evidence_strength": "High (significantly reduces HR, BP, PSQ scores in analog simulation)",
+    "alternative_interventions": [
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I07 Weekly private conference with psychologist",
+      "I21 CAPCOM buddy system"
+    ],
     "sources": [
-      "P01",
-      "P04",
+      "P11",
       "P22"
     ]
   },
@@ -1203,11 +1404,16 @@
         "category": "Mood & Affect"
       }
     ],
-    "intervention_id": "I44",
-    "intervention": "Astronaut-trained in-crew psychologist (in-person, no latency)",
+    "intervention_id": "I45",
+    "intervention": "Guided meditation / mindfulness sessions for acute stress reduction",
     "intervention_category": "Psychological Support",
-    "delivery_method": "In-person: embedded psychologist crewmember trained in guided meditation and CBT",
-    "evidence_strength": "High (RCT analog, N=24; outperformed all teletherapy conditions on HR, BP, PSQ)",
+    "delivery_method": "In-person or asynchronous audio/video; 15-minute structured sessions",
+    "evidence_strength": "High (significantly reduces HR, BP, PSQ scores in analog simulation)",
+    "alternative_interventions": [
+      "I44 Astronaut-trained in-crew psychologist (in-person, no latency)",
+      "I68 Passive / continuous physiological monitoring (Astroskin-type biovest)",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly"
+    ],
     "sources": [
       "P11",
       "P23"
@@ -1237,6 +1443,10 @@
     "intervention_category": "Monitoring",
     "delivery_method": "Periodic blood sampling; in-mission analysis capability required",
     "evidence_strength": "Moderate (emerging; validated post-flight; in-mission feasibility being developed)",
+    "alternative_interventions": [
+      "I51 Circadian-based interventions for neurodegenerative prevention (light, exercise, melatonin)",
+      "I68 Passive / continuous physiological monitoring (Astroskin-type biovest)"
+    ],
     "sources": [
       "P27"
     ]
@@ -1265,6 +1475,11 @@
     "intervention_category": "Psychological Support",
     "delivery_method": "Real-time video; audio link",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I19 Leisure time structuring",
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I30 Care packages and surprise supply deliveries"
+    ],
     "sources": [
       "P01",
       "P04",
@@ -1295,6 +1510,11 @@
     "intervention_category": "Behavioral",
     "delivery_method": "Mission scheduling tool; personalized sleep timing autonomy; monitored short naps",
     "evidence_strength": "Moderate-High (NASA scheduling dashboard development; Chinese astronaut feedback)",
+    "alternative_interventions": [
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)",
+      "I48 Blue/green LED circadian lighting system (ISS SSLA: 3 modes)"
+    ],
     "sources": [
       "P29"
     ]
@@ -1318,11 +1538,16 @@
         "category": "Behavioral/Adaptive"
       }
     ],
-    "intervention_id": "I55",
-    "intervention": "Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation",
-    "intervention_category": "Behavioral",
-    "delivery_method": "Self-administered; anecdotal reports from Antarctic expeditions; guided audio/video",
-    "evidence_strength": "Moderate (anecdotal Antarctic evidence; ground-based mindfulness strong evidence)",
+    "intervention_id": "I56",
+    "intervention": "Multimodal biobehavioral stress monitoring (cortisol/hair, dopamine/serotonin/urine, wearables, PSQ)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "Monthly hair samples; bimonthly urine; wrist wearables for sleep/RHR/activity; weekly self-report VAS",
+    "evidence_strength": "High (validated across 3 HI-SEAS 8-12 month missions; N=18; multivariate integration)",
+    "alternative_interventions": [
+      "I57 Proactive intervention at the 4\u20136 month critical window (before deprivation-disruption transition)",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation",
+      "I58 Flexible idiosyncratic policies (personalized code of conduct allowing individual schedule variation)"
+    ],
     "sources": [
       "P42",
       "P43"
@@ -1347,14 +1572,18 @@
         "category": "Neurochemical"
       }
     ],
-    "intervention_id": "I07",
-    "intervention": "Weekly private conference with psychologist",
-    "intervention_category": "Psychological Support",
-    "delivery_method": "Real-time video; audio link",
+    "intervention_id": "I19",
+    "intervention": "Leisure time structuring",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission schedule includes free time blocks",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I30 Care packages and surprise supply deliveries",
+      "I34 Biophilic VR nature environments (immersive)",
+      "I37 Digital nature images and natural audio (passive)"
+    ],
     "sources": [
       "P01",
-      "P04",
       "P43"
     ]
   },
@@ -1377,11 +1606,16 @@
         "category": "Neurobiological"
       }
     ],
-    "intervention_id": "I59",
-    "intervention": "Probiotic / psychobiotic supplementation",
-    "intervention_category": "Nutritional",
-    "delivery_method": "Oral capsules or fermented food containing Lactobacillus helveticus + Bifidobacterium longum (evidence-based strains); daily supplementation protocol",
-    "evidence_strength": "Moderate-High (animal models: reduces anxiety/depression-like behavior; human studies: reduces stress + improves mood; psychobiotics confirmed)",
+    "intervention_id": "I60",
+    "intervention": "Routine gut microbiome monitoring (non-invasive biomarker surveillance)",
+    "intervention_category": "Monitoring",
+    "delivery_method": "Regular fecal/saliva/urine biospecimen analysis; combined with self-report psychological assessments and blood biomarkers (cortisol, inflammatory cytokines, MMP8); non-invasive composite scoring for early neuropsychological risk detection",
+    "evidence_strength": "Moderate (proposed framework; MARS500 and ISS data support feasibility; full integration not yet standard)",
+    "alternative_interventions": [
+      "I59 Probiotic / psychobiotic supplementation",
+      "I61 Prebiotic dietary protocol (high-fiber, diverse food supply)",
+      "I62 Exercise as gut-barrier and BBB protective countermeasure"
+    ],
     "sources": [
       "P48"
     ]
@@ -1410,6 +1644,11 @@
     "intervention_category": "Preparation",
     "delivery_method": "4\u20138 weeks pre-launch: high-fiber prebiotic diet + probiotic course to build resilient microbiome baseline; reduces prelaunch stress microbiome disruption; documented: prelaunch stress disrupts Lactobacillus \u2014 optimization reduces vulnerability",
     "evidence_strength": "Moderate (emerging; supported by prelaunch dysbiosis data; clinical framework for probiotic loading validated on Earth)",
+    "alternative_interventions": [
+      "I59 Probiotic / psychobiotic supplementation",
+      "I60 Routine gut microbiome monitoring (non-invasive biomarker surveillance)",
+      "I61 Prebiotic dietary protocol (high-fiber, diverse food supply)"
+    ],
     "sources": [
       "P48"
     ]
@@ -1438,6 +1677,11 @@
     "intervention_category": "Behavioral",
     "delivery_method": "Mandatory exercise protocol with specific anti-inflammatory framing; regular aerobic exercise \u2192 enhances BBB astrocyte density + aquaporin-4 + anti-inflammatory cytokine profile; protects gut barrier; promotes healthy microbiome composition",
     "evidence_strength": "High (established: exercise improves gut microbiome diversity; BBB protection via astrocyte/AQP4 upregulation confirmed)",
+    "alternative_interventions": [
+      "I63 Stress management to protect HPA-barrier integrity axis",
+      "I60 Routine gut microbiome monitoring (non-invasive biomarker surveillance)",
+      "I59 Probiotic / psychobiotic supplementation"
+    ],
     "sources": [
       "P48"
     ]
@@ -1466,6 +1710,11 @@
     "intervention_category": "Nutritional",
     "delivery_method": "Diverse prebiotic-rich food supply (fiber variety, fermented foods, polyphenols); scheduled dietary variety to support butyrate-producing bacteria; minimizes monotonous diet",
     "evidence_strength": "Moderate (MARS500 dietary data; Earth studies: dietary fiber diversity \u2192 microbiome diversity \u2192 better mental health outcomes)",
+    "alternative_interventions": [
+      "I59 Probiotic / psychobiotic supplementation",
+      "I60 Routine gut microbiome monitoring (non-invasive biomarker surveillance)",
+      "I62 Exercise as gut-barrier and BBB protective countermeasure"
+    ],
     "sources": [
       "P48"
     ]
@@ -1488,6 +1737,11 @@
     "intervention_category": "Monitoring",
     "delivery_method": "VR platform with functional 3D cognitive assessment tasks (executive function, visuospatial, sensorimotor); captures movement + performance in dynamic environments; multimodal data input to ML models for symptom prediction; covers domains vulnerable in LDSE (PFC, hippocampus, basal ganglia, striatal memory)",
     "evidence_strength": "Moderate-High (emerging; Nesplora Aquarium: predicted depression/anxiety beyond classical methods; Thymia: speech + n-Back fusion improves depression diagnosis accuracy; Bayesian networks improve prediction further)",
+    "alternative_interventions": [
+      "I66 Passive leisure activity dashboard / VR usage tracking (self-monitoring)",
+      "I67 VR-delivered asynchronous CBT (cognitive-behavioural formulation)",
+      "I69 VR Earthscapes / self-transcendent emotion induction"
+    ],
     "sources": [
       "P25"
     ]
@@ -1516,6 +1770,11 @@
     "intervention_category": "Psychological Support",
     "delivery_method": "Immersive VR simulations of Earth-views (Earthscapes), natural scenes, and urban scenery; SIRIUS-21 analog: Earthscapes facilitate self-transcendent emotions during prolonged isolation; dynamic urban scenery valued after long isolation periods (Anderson et al., Mars analog studies); also: multisensory VR stimulation (Carulli 2019)",
     "evidence_strength": "Moderate-High (biophilia literature + VR nature = stress reduction; Earthscapes in SIRIUS-21; Earth-gazing repeatedly associated with positive affect for ISS astronauts)",
+    "alternative_interventions": [
+      "I40 EARTH system (Emotional Activities Related to Health \u2013 VR positive psychology)",
+      "I07 Weekly private conference with psychologist",
+      "I30 Care packages and surprise supply deliveries"
+    ],
     "sources": [
       "P25"
     ]
@@ -1539,11 +1798,16 @@
         "category": "Mood & Affect"
       }
     ],
-    "intervention_id": "I65",
-    "intervention": "VR-based multimodal behavioural health assessment (functional cognitive testing)",
+    "intervention_id": "I66",
+    "intervention": "Passive leisure activity dashboard / VR usage tracking (self-monitoring)",
     "intervention_category": "Monitoring",
-    "delivery_method": "VR platform with functional 3D cognitive assessment tasks (executive function, visuospatial, sensorimotor); captures movement + performance in dynamic environments; multimodal data input to ML models for symptom prediction; covers domains vulnerable in LDSE (PFC, hippocampus, basal ganglia, striatal memory)",
-    "evidence_strength": "Moderate-High (emerging; Nesplora Aquarium: predicted depression/anxiety beyond classical methods; Thymia: speech + n-Back fusion improves depression diagnosis accuracy; Bayesian networks improve prediction further)",
+    "delivery_method": "Automated dashboard tracking time distribution across VR leisure activities; compares to individual pre-flight baselines; reflective questions triggered by consistent deviations; sociometric tracking of virtual interaction patterns; primarily for crew self-use (not mission control)",
+    "evidence_strength": "Moderate (conceptual; computerised health dashboards previously trialled; ANSIBLE sociometric tracking piloted in Mars-520 analog)",
+    "alternative_interventions": [
+      "I72 Psychological safety framework for monitoring (informed consent + career-protection policy)",
+      "I65 VR-based multimodal behavioural health assessment (functional cognitive testing)",
+      "I07 Weekly private conference with psychologist"
+    ],
     "sources": [
       "P25"
     ]
@@ -1567,14 +1831,18 @@
         "category": "Interpersonal"
       }
     ],
-    "intervention_id": "I07",
-    "intervention": "Weekly private conference with psychologist",
-    "intervention_category": "Psychological Support",
-    "delivery_method": "Real-time video; audio link",
+    "intervention_id": "I19",
+    "intervention": "Leisure time structuring",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission schedule includes free time blocks",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I30 Care packages and surprise supply deliveries",
+      "I34 Biophilic VR nature environments (immersive)",
+      "I37 Digital nature images and natural audio (passive)"
+    ],
     "sources": [
       "P01",
-      "P04",
       "P49"
     ]
   },
@@ -1602,6 +1870,11 @@
     "intervention_category": "Social",
     "delivery_method": "Self-facilitated group discussion",
     "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
     "sources": [
       "P01",
       "P49"
@@ -1631,6 +1904,11 @@
     "intervention_category": "Social",
     "delivery_method": "Self-facilitated group discussion",
     "evidence_strength": "Moderate",
+    "alternative_interventions": [
+      "I22 Art therapy / expressive activities",
+      "I45 Guided meditation / mindfulness sessions for acute stress reduction",
+      "I55 Yoga / mindfulness meditation / self-hypnosis for psychological detachment facilitation"
+    ],
     "sources": [
       "P01",
       "P49"
@@ -1655,12 +1933,18 @@
         "category": "Interpersonal"
       }
     ],
-    "intervention_id": "I73",
-    "intervention": "Biophilic elements: plant-growing experiments and nature media",
-    "intervention_category": "Environmental / Habitability",
-    "delivery_method": "Plants grown on ISS (VEGGIE system); nature soundscapes; Earth-view Cupola access; nature imagery packages",
-    "evidence_strength": "Moderate-High (strong astronaut endorsement; limited controlled study)",
+    "intervention_id": "I19",
+    "intervention": "Leisure time structuring",
+    "intervention_category": "Behavioral",
+    "delivery_method": "Mission schedule includes free time blocks",
+    "evidence_strength": "High",
+    "alternative_interventions": [
+      "I73 Biophilic elements: plant-growing experiments and nature media",
+      "I30 Care packages and surprise supply deliveries",
+      "I34 Biophilic VR nature environments (immersive)"
+    ],
     "sources": [
+      "P01",
       "P49"
     ]
   },
@@ -1688,6 +1972,11 @@
     "intervention_category": "Psychological Support",
     "delivery_method": "Real-time video; audio link",
     "evidence_strength": "High",
+    "alternative_interventions": [
+      "I21 CAPCOM buddy system",
+      "I17 Anxiolytics / Antidepressants",
+      "I44 Astronaut-trained in-crew psychologist (in-person, no latency)"
+    ],
     "sources": [
       "P01",
       "P04",
@@ -1713,13 +2002,18 @@
         "category": "Cognitive"
       }
     ],
-    "intervention_id": "I14",
-    "intervention": "Bull sessions / unguided crew debriefs",
-    "intervention_category": "Social",
-    "delivery_method": "Self-facilitated group discussion",
-    "evidence_strength": "Moderate",
+    "intervention_id": "I45",
+    "intervention": "Guided meditation / mindfulness sessions for acute stress reduction",
+    "intervention_category": "Psychological Support",
+    "delivery_method": "In-person or asynchronous audio/video; 15-minute structured sessions",
+    "evidence_strength": "High (significantly reduces HR, BP, PSQ scores in analog simulation)",
+    "alternative_interventions": [
+      "I77 Private Psychological Conference (PPC) with psychologist/psychiatrist biweekly",
+      "I13 Cognitive self-assessment (WinSCAT, MRAB)",
+      "I07 Weekly private conference with psychologist"
+    ],
     "sources": [
-      "P01",
+      "P11",
       "P49"
     ]
   },
@@ -1747,6 +2041,11 @@
     "intervention_category": "Medical / Selection",
     "delivery_method": "Immune panel (CBC/differential, CRP, IgE, latent virus seropositivity); allergy/hypersensitivity history; patch testing; pre-flight quarantine",
     "evidence_strength": "Moderate-High (current ISS protocol; evidence for infectious disease risk reduction)",
+    "alternative_interventions": [
+      "I82 Immune-optimized dietary supplementation (omega-3, probiotics, vitamins, polyphenols)",
+      "I84 Beta-blocker therapy (propranolol) for stress-immune modulation",
+      "I80 Health Stabilization Program (HSP) \u2014 pre-flight quarantine and pathogen screening"
+    ],
     "sources": [
       "P50"
     ]
@@ -1775,6 +2074,11 @@
     "intervention_category": "Behavioral / Fatigue Management",
     "delivery_method": "Pre-flight sleep history assessment; medication titration protocols (hypnotics/alerting agents); light/dark schedule recommendations; jet lag management prior to launch",
     "evidence_strength": "High (evidence-based; operational at NASA)",
+    "alternative_interventions": [
+      "I83 Structured exercise regimen (moderate aerobic + resistance) for immune maintenance",
+      "I12 Actigraphy / Oura ring",
+      "I16 Hypnotics (zolpidem, temazepam)"
+    ],
     "sources": [
       "P50"
     ]
@@ -1803,6 +2107,11 @@
     "intervention_category": "Medical / Selection",
     "delivery_method": "Immune panel (CBC/differential, CRP, IgE, latent virus seropositivity); allergy/hypersensitivity history; patch testing; pre-flight quarantine",
     "evidence_strength": "Moderate-High (current ISS protocol; evidence for infectious disease risk reduction)",
+    "alternative_interventions": [
+      "I82 Immune-optimized dietary supplementation (omega-3, probiotics, vitamins, polyphenols)",
+      "I84 Beta-blocker therapy (propranolol) for stress-immune modulation",
+      "I80 Health Stabilization Program (HSP) \u2014 pre-flight quarantine and pathogen screening"
+    ],
     "sources": [
       "P50"
     ]

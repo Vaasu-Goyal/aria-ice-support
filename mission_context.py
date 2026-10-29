@@ -1,17 +1,17 @@
 """
 Mission-phase context layer, built directly from 6_TemporalPatterns.
 
-This is the piece the director's requirement actually needs: ARIA should
-know not just "what trigger is active" but "where in the mission are we,
-and what does the literature say typically happens here" -- so a complaint
-about irritability on day 20 gets a different response than the identical
-complaint on day 300 (Q3, where irritability is the EXPECTED dominant
-state, not an outlier).
+Given a mission day, returns the phase and what the literature says is
+typically happening then (dominant state, expected tone, critical events),
+so a complaint on day 20 gets a different response than the same
+complaint on day 300 (Q3).
 """
 import re
+from pathlib import Path
+
 import pandas as pd
 
-SRC = "ICE_Astronaut_Psych_SimDB_v8.xlsx"
+SRC = Path(__file__).parent / "ICE_Astronaut_Psych_SimDB_v8.xlsx"
 
 _tp = pd.read_excel(SRC, sheet_name="6_TemporalPatterns")
 

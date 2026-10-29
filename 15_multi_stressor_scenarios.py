@@ -1,27 +1,33 @@
 """
-Builds multi-stressor, phase-grounded training scenarios: instead of one
-isolated trigger->intervention pair, each scenario bundles 2-3 co-occurring
-stressors that are actually plausible for a GIVEN mission phase (scored by
-symptom-ID overlap with that phase's 'Key Symptoms Active' from
-6_TemporalPatterns), plus that phase's own context (dominant emotional
-state, expected communication tone, critical events).
+Step 15: build multi-stressor, phase-grounded training scenarios.
 
-This is what lets ARIA's training data teach phase-aware, multi-stressor
-reasoning instead of single-fact lookups.
+Each scenario bundles 2-3 co-occurring stressors that are plausible for a
+GIVEN mission phase (scored by symptom-ID overlap with that phase's
+'Key Symptoms Active' from 6_TemporalPatterns), plus that phase's own
+context (dominant emotional state, expected tone, critical events).
+
+Input : grounding_bundles_reviewed.json  (step 16). Only bundles marked
+        usable_for_training are used.
+Output: multi_stressor_scenarios.json
 """
 import json
-import re
 import random
+import re
+import sys
 from pathlib import Path
 
 from mission_context import _tp, parse_ids, _PHASE_BOUNDS
 
 HERE = Path(__file__).parent
-BUNDLES_PATH = HERE / "grounding_bundles.json"
+BUNDLES_PATH = HERE / "grounding_bundles_reviewed.json"
 OUT_PATH = HERE / "multi_stressor_scenarios.json"
 
-with open(BUNDLES_PATH, encoding="utf-8") as f:
-    bundles = json.load(f)
+if not BUNDLES_PATH.exists():
+    sys.exit("grounding_bundles_reviewed.json not found. Run 14 then 16 first.")
+
+all_bundles = json.load(open(BUNDLES_PATH, encoding="utf-8"))
+bundles = [b for b in all_bundles if b.get("usable_for_training")]
+print(f"Using {len(bundles)} of {len(all_bundles)} bundles (rest excluded by review)")
 
 
 def strip_qualifier(sid):
@@ -29,7 +35,6 @@ def strip_qualifier(sid):
     return re.sub(r"\s*\(.*?\)", "", sid).strip()
 
 
-# score each bundle's relevance to each in-mission phase
 IN_MISSION_PHASES = ["PH1", "PH2", "PH3", "PH4", "PH5"]
 phase_rows = {pid: _tp[_tp["Phase ID"] == pid].iloc[0] for pid in IN_MISSION_PHASES}
 phase_symptom_ids = {
@@ -52,7 +57,6 @@ print("=== Bundles matched per phase (by symptom-ID overlap) ===")
 for pid in IN_MISSION_PHASES:
     print(f"{pid} ({phase_rows[pid]['Mission Phase']}): {len(relevance[pid])} relevant bundles")
 
-# ---- build multi-stressor scenarios: 2-3 co-occurring triggers per phase ----
 random.seed(42)
 scenarios = []
 for pid in IN_MISSION_PHASES:
@@ -60,7 +64,6 @@ for pid in IN_MISSION_PHASES:
     if len(candidates) < 2:
         continue
     row = phase_rows[pid]
-    # generate several scenarios per phase, each with a different stressor combo
     n_scenarios = min(4, len(candidates) // 2)
     for i in range(n_scenarios):
         combo = random.sample(candidates, k=min(random.choice([2, 2, 3]), len(candidates)))
@@ -84,6 +87,7 @@ for pid in IN_MISSION_PHASES:
                     "symptoms": [s["symptom"] for s in c["symptoms"]],
                     "intervention_id": c["intervention_id"], "intervention": c["intervention"],
                     "delivery_method": c["delivery_method"],
+                    "medication_note": c.get("medication_note", ""),
                     "sources": c["sources"],
                 }
                 for c in combo
@@ -91,7 +95,7 @@ for pid in IN_MISSION_PHASES:
         })
 
 with open(OUT_PATH, "w", encoding="utf-8") as f:
-    json.dump(scenarios, f, indent=2)
+    json.dump(scenarios, f, indent=2, ensure_ascii=False)
 
 print(f"\nBuilt {len(scenarios)} multi-stressor phase-grounded scenarios")
 for s in scenarios[:3]:

@@ -1,5 +1,5 @@
 """
-Builds grounding bundles for synthetic LoRA training-pair generation.
+Step 14: build grounding bundles from the knowledge base.
 
 Each bundle = one Trigger + its linked Symptom(s) + the best-matching
 Intervention, found by real ID cross-reference, with source citations kept
@@ -9,9 +9,12 @@ Matching rule: candidates are every intervention that targets the trigger
 itself or any of its linked symptoms. They are ranked by (1) a direct hit
 on the trigger ID, (2) how many of the trigger's linked symptoms the
 intervention targets, (3) evidence strength. The top 3 alternatives are
-kept so a human can swap them in during review (see bundle_review.csv).
-Ranking improves on "take the first match", but ties remain, so human
-review is still required before training.
+kept. Ranking beats "take the first match" but ties remain, which is why
+a human review (step 16) is required before any training data is made.
+
+Outputs
+  grounding_bundles.json                  auto-built bundles (UNREVIEWED)
+  review/bundle_review_template.csv       blank sheet for the human reviewer
 """
 import csv
 import json
@@ -44,7 +47,6 @@ def score(irow, tid, linked_ids):
     return (direct + overlap, evidence)
 
 
-# index interventions by every symptom/trigger ID they target
 intervention_by_target = {}
 for _, row in interventions.iterrows():
     for target_id in parse_ids(row.get("Target Symptom/Trigger")):
@@ -61,7 +63,7 @@ for tid, trow in triggers.iterrows():
         for r in intervention_by_target.get(sid, []):
             candidates[r["ID"]] = r
     if not candidates:
-        continue  # no traceable intervention for this trigger
+        continue
 
     ranked = sorted(candidates.values(),
                     key=lambda r: score(r, tid, linked_symptom_ids), reverse=True)
@@ -69,7 +71,7 @@ for tid, trow in triggers.iterrows():
     alternatives = [f'{r["ID"]} {r["Intervention"]}' for r in ranked[1:4]]
 
     symptom_descs = []
-    for sid in linked_symptom_ids[:2]:  # cap at 2 for prompt brevity
+    for sid in linked_symptom_ids[:2]:
         if sid in symptoms.index:
             srow = symptoms.loc[sid]
             symptom_descs.append({
@@ -99,8 +101,8 @@ print(f"Built {len(bundles)} grounding bundles (of {len(triggers)} triggers)")
 with open(HERE / "grounding_bundles.json", "w", encoding="utf-8") as f:
     json.dump(bundles, f, indent=2, default=str)
 
-# human review sheet: mark each pairing good / weak / wrong
-with open(HERE / "bundle_review.csv", "w", newline="", encoding="utf-8-sig") as f:
+(HERE / "review").mkdir(exist_ok=True)
+with open(HERE / "review" / "bundle_review_template.csv", "w", newline="", encoding="utf-8-sig") as f:
     w = csv.writer(f)
     w.writerow(["trigger_id", "trigger", "linked_symptoms", "chosen_intervention",
                 "alternatives", "verdict (good/weak/wrong)", "better_intervention_id"])
@@ -111,4 +113,4 @@ with open(HERE / "bundle_review.csv", "w", newline="", encoding="utf-8-sig") as 
             f'{b["intervention_id"]} {b["intervention"]}',
             " | ".join(b["alternative_interventions"]), "", "",
         ])
-print("Wrote grounding_bundles.json and bundle_review.csv")
+print("Wrote grounding_bundles.json and review/bundle_review_template.csv")
