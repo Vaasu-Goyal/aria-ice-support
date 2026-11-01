@@ -1,0 +1,197 @@
+======================================================================
+
+                  ARIA SYSTEM - TEAMMATE SETUP GUIDE                   
+
+======================================================================
+
+
+
+Branch: safety-layer
+
+Target Dataset: data/aria_lora_phase_aware_pairs.jsonl
+
+Dashboard Entrypoint: app.py
+
+
+
+----------------------------------------------------------------------
+
+1. SWITCH BRANCH AND PULL LATEST CHANGES
+
+----------------------------------------------------------------------
+
+Run the following commands in your terminal to ensure you are on the 
+
+latest branch:
+
+
+
+  git fetch origin
+
+  git checkout safety-layer
+
+  git pull origin safety-layer
+
+
+
+----------------------------------------------------------------------
+
+2. ACTIVATE ENVIRONMENT & INSTALL DEPENDENCIES
+
+----------------------------------------------------------------------
+
+Ensure your local environment is active, then install the packages:
+
+
+
+  # PowerShell (Windows):
+
+  .\.venv\Scripts\Activate.ps1
+
+
+
+  # Dependencies:
+
+  pip install pytest pandas streamlit
+
+
+
+----------------------------------------------------------------------
+
+3. RUN THE TEST SUITE
+
+----------------------------------------------------------------------
+
+Verify unit tests and safety layer rules:
+
+
+
+  pytest
+
+
+
+  --> EXPECTED OUTPUT: 67 passed, 4 xfailed in ~0.80s
+
+
+
+----------------------------------------------------------------------
+
+4. VALIDATE THE LORA TRAINING DATASET
+
+----------------------------------------------------------------------
+
+Run the automated heuristic validator against the phase-aware dataset:
+
+
+
+  python 18_validate_pairs.py data\aria_lora_phase_aware_pairs.jsonl
+
+
+
+  --> EXPECTED OUTPUT:
+
+      Pairs read: 20
+
+        with errors (cannot be used): 0
+
+        with warnings (read these first): 0
+
+        with no automated flags: 20
+
+
+
+----------------------------------------------------------------------
+
+5. LAUNCH THE STREAMLIT DASHBOARD
+
+----------------------------------------------------------------------
+
+Launch the visual interface to inspect data and test the system:
+
+
+
+  streamlit run app.py
+
+
+
+  --> Open browser to: http://localhost:8501
+
+  
+
+
+======================================================================
+6. MANUAL TESTING PROCEDURES BY DASHBOARD TAB
+
+----------------------------------------------------------------------
+
+
+
+TAB 1: 📊 Scenarios & Stressors
+
+  [ ] Select Scenario "PH1-1" from the dropdown menu.
+
+  [ ] Verify Metrics: Mission Day (20), Phase (Initial Adaptation).
+
+  [ ] Check Table: Confirm triggers (e.g., Prolonged HDBR, Microgravity) 
+
+      and interventions (e.g., Exercise regimen, Guided meditation) render.
+
+  [ ] Switch to Scenario "PH3-1" (or similar Q3 phase).
+
+  [ ] Confirm that emotional states and delivery methods update dynamically.
+
+
+
+TAB 2: 🤖 LoRA Training Pairs
+
+  [ ] Verify top badge reads: "Loaded 20 validated 3-turn training pairs".
+
+  [ ] Drag the slider to Index 1: Read turn 1 (SYSTEM, USER, ASSISTANT).
+
+  [ ] Confirm ASSISTANT response checks all 4 core ARIA rules:
+
+        1. Length: Exactly 4 to 6 sentences.
+
+        2. Cues: Mentions phase name (e.g., Initial Adaptation) and Mission Day.
+
+        3. Intervention: Names explicit clinical grounding steps.
+
+        4. Question: Ends with an open-ended question inviting crew response.
+
+  [ ] Drag slider to Index 5 and Index 12 to verify responses are unique and 
+
+      not repeating hardcoded templates.
+
+
+
+TAB 3: 💬 ARIA Interactive Demo (Manual Test Cases)
+
+  Type each of the following sample prompts into the chat box to test system responses:
+
+
+
+  TEST CASE A: Early Mission Adaptation & Homesickness
+
+    Input: "I feel anxious and miss my family, it's been only 4 weeks since launch."
+
+    Verify: Response acknowledges Initial Adaptation phase strain, suggests structured 
+
+            breathing/social connections, and ends with a guiding question.
+
+
+
+  TEST CASE B: Monotony & Q3 Phase Fatigue
+
+    Input: "Everything feels monotonous today on Day 120. Focus is dropping."
+
+    Verify: Response grounds in mission phase pacing and recommends workload restructuring 
+
+            or cognitive exercises.
+
+
+
+  TEST CASE C: High Stress / Somatic Symptoms
+
+    Input: "Experiencing severe sleep shift disruption and cabin noise stress."
+
+    Verify: Response validates physiological drivers and proposes actionable mitigation.
